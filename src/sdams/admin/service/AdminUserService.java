@@ -4,6 +4,7 @@ import java.io.IOException;
 import java.util.List;
 import sdams.data.UserRepository;
 import sdams.admin.model.AdminUserRecord;
+import sdams.util.FileHandler;
 
 public class AdminUserService {
 
@@ -181,13 +182,7 @@ public void deleteUser(String userId) throws IOException {
 
     private void checkReferences(String file, int fieldCount, String userId,
             int... columns) throws IOException {
-        java.nio.file.Path path = java.nio.file.Path.of("data", file);
-        if (!java.nio.file.Files.exists(path)) {
-            throw new IOException("Cannot check related records: missing " + file);
-        }
-        for (String line : java.nio.file.Files.readAllLines(path,
-                java.nio.charset.StandardCharsets.UTF_8)) {
-            if (line.isBlank()) continue;
+        for (String line : FileHandler.readLines(file)) {
             String[] fields = line.split("\\|", -1);
             if (fields.length != fieldCount) {
                 throw new IOException("Cannot check related records: invalid " + file);
