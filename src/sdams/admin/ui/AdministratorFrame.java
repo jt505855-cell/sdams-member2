@@ -27,20 +27,19 @@ public class AdministratorFrame extends javax.swing.JFrame {
     /**
      * Creates new form AdministratorFrame
      */
- public AdministratorFrame() {
-    initComponents();
-    setTitle("SDAMS - Administrator");
-setSize(520, 750);
-setLocationRelativeTo(null);
-    javax.swing.JButton logout = new javax.swing.JButton("Logout");
-    logout.addActionListener(event -> {
-        new sdams.LoginFrame().setVisible(true);
-        dispose();
-    });
-    getContentPane().add(logout, java.awt.BorderLayout.SOUTH);
-    loadUserTables();
-    loadPaymentTable();
-}
+    public AdministratorFrame() {
+        initComponents();
+        setMinimumSize(new java.awt.Dimension(880, 660));
+        setSize(920, 700);
+        setLocationRelativeTo(null);
+        loadUserTables();
+        loadPaymentTable();
+    }
+
+    public AdministratorFrame(sdams.model.Administrator administrator) {
+        this();
+        lblWelcome.setText("Welcome, " + administrator.getName());
+    }
 
 private void loadPaymentTable() {
     try {
@@ -133,36 +132,43 @@ private void loadUserTables() {
     @SuppressWarnings("unchecked")
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
-
-        jLabel14 = new javax.swing.JLabel();
+        lblWelcome = new javax.swing.JLabel();
+        btnLogout = new javax.swing.JButton();
         jTabbedPane1 = new javax.swing.JTabbedPane();
         jPanel1 = new javax.swing.JPanel();
+        jLabel8 = new javax.swing.JLabel();
+        txtSearchStaff = new javax.swing.JTextField();
+        btnSearchStaff = new javax.swing.JButton();
+        btnResetStaffSearch = new javax.swing.JButton();
+        lblStaffRecords = new javax.swing.JLabel();
+        jScrollPane1 = new javax.swing.JScrollPane();
+        tblStaff = new javax.swing.JTable();
+        lblStaffDetails = new javax.swing.JLabel();
         jLabel1 = new javax.swing.JLabel();
         txtStaffId = new javax.swing.JTextField();
-        jLabel2 = new javax.swing.JLabel();
         jLabel3 = new javax.swing.JLabel();
         txtStaffName = new javax.swing.JTextField();
-        jLabel4 = new javax.swing.JLabel();
         jLabel6 = new javax.swing.JLabel();
-        jLabel10 = new javax.swing.JLabel();
         txtStaffPhone = new javax.swing.JTextField();
+        jLabel10 = new javax.swing.JLabel();
         txtStaffEmail = new javax.swing.JTextField();
         jLabel11 = new javax.swing.JLabel();
         cmbStaffRole = new javax.swing.JComboBox<>();
-        jLabel5 = new javax.swing.JLabel();
         jLabel7 = new javax.swing.JLabel();
         pwdStaffPassword = new javax.swing.JPasswordField();
         btnAddStaff = new javax.swing.JButton();
         btnUpdateStaff = new javax.swing.JButton();
         btnDeleteStaff = new javax.swing.JButton();
         btnClearStaff = new javax.swing.JButton();
-        jLabel8 = new javax.swing.JLabel();
-        txtSearchStaff = new javax.swing.JTextField();
-        btnSearchStaff = new javax.swing.JButton();
-        jScrollPane1 = new javax.swing.JScrollPane();
-        tblStaff = new javax.swing.JTable();
         jPanel2 = new javax.swing.JPanel();
-        jLabel9 = new javax.swing.JLabel();
+        jLabel13 = new javax.swing.JLabel();
+        txtSearchStudent = new javax.swing.JTextField();
+        btnSearchStudent = new javax.swing.JButton();
+        btnResetStudentSearch = new javax.swing.JButton();
+        lblStudentRecords = new javax.swing.JLabel();
+        jScrollPane2 = new javax.swing.JScrollPane();
+        tblStudent = new javax.swing.JTable();
+        lblStudentDetails = new javax.swing.JLabel();
         lblStudentId = new javax.swing.JLabel();
         txtStudentId = new javax.swing.JTextField();
         lblStudentName = new javax.swing.JLabel();
@@ -177,448 +183,383 @@ private void loadUserTables() {
         btnUpdateStudent = new javax.swing.JButton();
         btnDeleteStudent = new javax.swing.JButton();
         btnClearStudent = new javax.swing.JButton();
-        jLabel13 = new javax.swing.JLabel();
-        txtSearchStudent = new javax.swing.JTextField();
-        btnSearchStudent = new javax.swing.JButton();
-        jScrollPane2 = new javax.swing.JScrollPane();
-        tblStudent = new javax.swing.JTable();
         jPanel3 = new javax.swing.JPanel();
         lblPaymentStudentId = new javax.swing.JLabel();
         txtPaymentStudentId = new javax.swing.JTextField();
         btnSearchPayment = new javax.swing.JButton();
         btnResetPayment = new javax.swing.JButton();
         btnRefreshPayment = new javax.swing.JButton();
+        lblPaymentRecords = new javax.swing.JLabel();
         jScrollPane3 = new javax.swing.JScrollPane();
         tblPayment = new javax.swing.JTable();
-
-        jLabel14.setText("jLabel14");
-
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-
-        jLabel1.setText("Staff ID:");
-
-        jLabel3.setText("Name:");
-
-        jLabel6.setText("Phone:");
-
-        jLabel10.setText("Email:");
-
-        txtStaffPhone.addActionListener(this::txtStaffPhoneActionPerformed);
-
-        jLabel11.setText("Role:");
-
-        cmbStaffRole.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Instructor", "Facilities Officer", "Attendance Officer" }));
-        cmbStaffRole.addActionListener(this::cmbStaffRoleActionPerformed);
-
-        jLabel7.setText("Password:");
-
-        pwdStaffPassword.addActionListener(this::pwdStaffPasswordActionPerformed);
-
-        btnAddStaff.setText("Add");
-        btnAddStaff.addActionListener(this::btnAddStaffActionPerformed);
-
-        btnUpdateStaff.setText("Update");
-        btnUpdateStaff.addActionListener(this::btnUpdateStaffActionPerformed);
-
-        btnDeleteStaff.setText("Delete");
-        btnDeleteStaff.addActionListener(this::btnDeleteStaffActionPerformed);
-
-        btnClearStaff.setText("Clear");
-        btnClearStaff.addActionListener(this::btnClearStaffActionPerformed);
-
-        jLabel8.setText("Search:");
-
+        setTitle("Administrator Dashboard");
+        lblWelcome.setText("Welcome, Administrator");
+        lblWelcome.setFont(new java.awt.Font("SansSerif", 1, 20));
+        btnLogout.setText("Logout");
+        btnLogout.setFont(new java.awt.Font("SansSerif", 0, 14));
+        btnLogout.addActionListener(this::btnLogoutActionPerformed);
+        jTabbedPane1.setFont(new java.awt.Font("SansSerif", 0, 14));
+        jLabel8.setText("Search");
+        jLabel8.setFont(new java.awt.Font("SansSerif", 0, 14));
         txtSearchStaff.setColumns(15);
-
+        txtSearchStaff.setToolTipText("User ID or name");
+        txtSearchStaff.setFont(new java.awt.Font("SansSerif", 0, 14));
         btnSearchStaff.setText("Search");
+        btnSearchStaff.setFont(new java.awt.Font("SansSerif", 0, 14));
         btnSearchStaff.addActionListener(this::btnSearchStaffActionPerformed);
-
-        tblStaff.setModel(new javax.swing.table.DefaultTableModel(
-            new Object [][] {
-
-            },
-            new String [] {
-                "Staff ID", "Name", "Phone", "Email", "Role"
-            }
-        ) {
-            Class[] types = new Class [] {
-                java.lang.String.class, java.lang.String.class, java.lang.String.class, java.lang.String.class, java.lang.String.class
-            };
-            boolean[] canEdit = new boolean [] {
-                false, false, false, false, false
-            };
-
-            public Class getColumnClass(int columnIndex) {
-                return types [columnIndex];
-            }
-
-            public boolean isCellEditable(int rowIndex, int columnIndex) {
-                return canEdit [columnIndex];
-            }
-        });
-        tblStaff.addMouseListener(new java.awt.event.MouseAdapter() {
-            public void mouseClicked(java.awt.event.MouseEvent evt) {
-                tblStaffMouseClicked(evt);
-            }
-        });
+        btnResetStaffSearch.setText("Reset");
+        btnResetStaffSearch.setFont(new java.awt.Font("SansSerif", 0, 14));
+        btnResetStaffSearch.addActionListener(this::btnResetStaffSearchActionPerformed);
+        lblStaffRecords.setText("Staff records");
+        lblStaffRecords.setFont(new java.awt.Font("SansSerif", 1, 14));
+        jScrollPane1.setFont(new java.awt.Font("SansSerif", 0, 14));
         jScrollPane1.setViewportView(tblStaff);
-
+        tblStaff.getTableHeader().setFont(new java.awt.Font("SansSerif", 0, 14));
+        tblStaff.setModel(new javax.swing.table.DefaultTableModel(new Object[0][5], new String[]{"Staff ID", "Name", "Phone", "Email", "Role"}) {
+            @Override public boolean isCellEditable(int row, int column) { return false; }
+            @Override public Class<?> getColumnClass(int column) { return String.class; }
+        });
+        tblStaff.setFont(new java.awt.Font("SansSerif", 0, 14));
+        tblStaff.setRowHeight(25);
+        tblStaff.setSelectionMode(0);
+        tblStaff.addMouseListener(new java.awt.event.MouseAdapter() {
+            @Override public void mouseClicked(java.awt.event.MouseEvent event) { tblStaffMouseClicked(event); }
+        });
+        lblStaffDetails.setText("Staff details");
+        lblStaffDetails.setFont(new java.awt.Font("SansSerif", 1, 14));
+        jLabel1.setText("Staff ID:");
+        jLabel1.setFont(new java.awt.Font("SansSerif", 0, 14));
+        txtStaffId.setFont(new java.awt.Font("SansSerif", 0, 14));
+        jLabel3.setText("Name:");
+        jLabel3.setFont(new java.awt.Font("SansSerif", 0, 14));
+        txtStaffName.setFont(new java.awt.Font("SansSerif", 0, 14));
+        jLabel6.setText("Phone:");
+        jLabel6.setFont(new java.awt.Font("SansSerif", 0, 14));
+        txtStaffPhone.setFont(new java.awt.Font("SansSerif", 0, 14));
+        txtStaffPhone.addActionListener(this::txtStaffPhoneActionPerformed);
+        jLabel10.setText("Email:");
+        jLabel10.setFont(new java.awt.Font("SansSerif", 0, 14));
+        txtStaffEmail.setFont(new java.awt.Font("SansSerif", 0, 14));
+        jLabel11.setText("Role:");
+        jLabel11.setFont(new java.awt.Font("SansSerif", 0, 14));
+        cmbStaffRole.setModel(new javax.swing.DefaultComboBoxModel<>(new String[]{"Instructor", "Facilities Officer", "Attendance Officer"}));
+        cmbStaffRole.setFont(new java.awt.Font("SansSerif", 0, 14));
+        cmbStaffRole.addActionListener(this::cmbStaffRoleActionPerformed);
+        jLabel7.setText("Password:");
+        jLabel7.setFont(new java.awt.Font("SansSerif", 0, 14));
+        pwdStaffPassword.setFont(new java.awt.Font("SansSerif", 0, 14));
+        pwdStaffPassword.addActionListener(this::pwdStaffPasswordActionPerformed);
+        btnAddStaff.setText("Add");
+        btnAddStaff.setFont(new java.awt.Font("SansSerif", 0, 14));
+        btnAddStaff.addActionListener(this::btnAddStaffActionPerformed);
+        btnUpdateStaff.setText("Update");
+        btnUpdateStaff.setFont(new java.awt.Font("SansSerif", 0, 14));
+        btnUpdateStaff.addActionListener(this::btnUpdateStaffActionPerformed);
+        btnDeleteStaff.setText("Delete");
+        btnDeleteStaff.setFont(new java.awt.Font("SansSerif", 0, 14));
+        btnDeleteStaff.addActionListener(this::btnDeleteStaffActionPerformed);
+        btnClearStaff.setText("Clear");
+        btnClearStaff.setFont(new java.awt.Font("SansSerif", 0, 14));
+        btnClearStaff.addActionListener(this::btnClearStaffActionPerformed);
+        jLabel13.setText("Search");
+        jLabel13.setFont(new java.awt.Font("SansSerif", 0, 14));
+        txtSearchStudent.setColumns(15);
+        txtSearchStudent.setToolTipText("User ID or name");
+        txtSearchStudent.setFont(new java.awt.Font("SansSerif", 0, 14));
+        btnSearchStudent.setText("Search");
+        btnSearchStudent.setFont(new java.awt.Font("SansSerif", 0, 14));
+        btnSearchStudent.addActionListener(this::btnSearchStudentActionPerformed);
+        btnResetStudentSearch.setText("Reset");
+        btnResetStudentSearch.setFont(new java.awt.Font("SansSerif", 0, 14));
+        btnResetStudentSearch.addActionListener(this::btnResetStudentSearchActionPerformed);
+        lblStudentRecords.setText("Student records");
+        lblStudentRecords.setFont(new java.awt.Font("SansSerif", 1, 14));
+        jScrollPane2.setFont(new java.awt.Font("SansSerif", 0, 14));
+        jScrollPane2.setViewportView(tblStudent);
+        tblStudent.getTableHeader().setFont(new java.awt.Font("SansSerif", 0, 14));
+        tblStudent.setModel(new javax.swing.table.DefaultTableModel(new Object[0][4], new String[]{"Student ID", "Name", "Phone", "Email"}) {
+            @Override public boolean isCellEditable(int row, int column) { return false; }
+            @Override public Class<?> getColumnClass(int column) { return String.class; }
+        });
+        tblStudent.setFont(new java.awt.Font("SansSerif", 0, 14));
+        tblStudent.setRowHeight(25);
+        tblStudent.setSelectionMode(0);
+        tblStudent.addMouseListener(new java.awt.event.MouseAdapter() {
+            @Override public void mouseClicked(java.awt.event.MouseEvent event) { tblStudentMouseClicked(event); }
+        });
+        lblStudentDetails.setText("Student details");
+        lblStudentDetails.setFont(new java.awt.Font("SansSerif", 1, 14));
+        lblStudentId.setText("Student ID:");
+        lblStudentId.setFont(new java.awt.Font("SansSerif", 0, 14));
+        txtStudentId.setFont(new java.awt.Font("SansSerif", 0, 14));
+        lblStudentName.setText("Name:");
+        lblStudentName.setFont(new java.awt.Font("SansSerif", 0, 14));
+        txtStudentName.setFont(new java.awt.Font("SansSerif", 0, 14));
+        lblStudentPhone.setText("Phone:");
+        lblStudentPhone.setFont(new java.awt.Font("SansSerif", 0, 14));
+        txtStudentPhone.setFont(new java.awt.Font("SansSerif", 0, 14));
+        lblStudentEmail.setText("Email:");
+        lblStudentEmail.setFont(new java.awt.Font("SansSerif", 0, 14));
+        txtStudentEmail.setFont(new java.awt.Font("SansSerif", 0, 14));
+        txtStudentEmail.addActionListener(this::txtStudentEmailActionPerformed);
+        jLabel12.setText("Password:");
+        jLabel12.setFont(new java.awt.Font("SansSerif", 0, 14));
+        pwdStudentPassword.setFont(new java.awt.Font("SansSerif", 0, 14));
+        btnAddStudent.setText("Add");
+        btnAddStudent.setFont(new java.awt.Font("SansSerif", 0, 14));
+        btnAddStudent.addActionListener(this::btnAddStudentActionPerformed);
+        btnUpdateStudent.setText("Update");
+        btnUpdateStudent.setFont(new java.awt.Font("SansSerif", 0, 14));
+        btnUpdateStudent.addActionListener(this::btnUpdateStudentActionPerformed);
+        btnDeleteStudent.setText("Delete");
+        btnDeleteStudent.setFont(new java.awt.Font("SansSerif", 0, 14));
+        btnDeleteStudent.addActionListener(this::btnDeleteStudentActionPerformed);
+        btnClearStudent.setText("Clear");
+        btnClearStudent.setFont(new java.awt.Font("SansSerif", 0, 14));
+        btnClearStudent.addActionListener(this::btnClearStudentActionPerformed);
+        lblPaymentStudentId.setText("Student ID:");
+        lblPaymentStudentId.setFont(new java.awt.Font("SansSerif", 0, 14));
+        txtPaymentStudentId.setColumns(15);
+        txtPaymentStudentId.setFont(new java.awt.Font("SansSerif", 0, 14));
+        btnSearchPayment.setText("Search");
+        btnSearchPayment.setFont(new java.awt.Font("SansSerif", 0, 14));
+        btnSearchPayment.addActionListener(this::btnSearchPaymentActionPerformed);
+        btnResetPayment.setText("Reset");
+        btnResetPayment.setFont(new java.awt.Font("SansSerif", 0, 14));
+        btnResetPayment.addActionListener(this::btnResetPaymentActionPerformed);
+        btnRefreshPayment.setText("Refresh");
+        btnRefreshPayment.setFont(new java.awt.Font("SansSerif", 0, 14));
+        btnRefreshPayment.addActionListener(this::btnRefreshPaymentActionPerformed);
+        lblPaymentRecords.setText("Payment history");
+        lblPaymentRecords.setFont(new java.awt.Font("SansSerif", 1, 14));
+        jScrollPane3.setFont(new java.awt.Font("SansSerif", 0, 14));
+        jScrollPane3.setViewportView(tblPayment);
+        tblPayment.getTableHeader().setFont(new java.awt.Font("SansSerif", 0, 14));
+        tblPayment.setModel(new javax.swing.table.DefaultTableModel(new Object[0][5], new String[]{"Payment ID", "Student ID", "Booking ID", "Amount", "Payment Date"}) {
+            @Override public boolean isCellEditable(int row, int column) { return false; }
+            @Override public Class<?> getColumnClass(int column) { return String.class; }
+        });
+        tblPayment.setFont(new java.awt.Font("SansSerif", 0, 14));
+        tblPayment.setRowHeight(25);
+        tblPayment.setSelectionMode(0);
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
-        jPanel1Layout.setHorizontalGroup(
-            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel1Layout.createSequentialGroup()
-                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(jPanel1Layout.createSequentialGroup()
-                        .addGap(6, 6, 6)
-                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addGroup(jPanel1Layout.createSequentialGroup()
-                                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                    .addGroup(jPanel1Layout.createSequentialGroup()
-                                        .addComponent(jLabel2)
-                                        .addGap(71, 71, 71)
-                                        .addComponent(jLabel5))
-                                    .addGroup(jPanel1Layout.createSequentialGroup()
-                                        .addComponent(jLabel10)
-                                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                                        .addComponent(txtStaffEmail, javax.swing.GroupLayout.PREFERRED_SIZE, 201, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                .addComponent(jLabel4))
-                            .addGroup(jPanel1Layout.createSequentialGroup()
-                                .addComponent(jLabel1)
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                .addComponent(txtStaffId, javax.swing.GroupLayout.PREFERRED_SIZE, 184, javax.swing.GroupLayout.PREFERRED_SIZE))
-                            .addGroup(jPanel1Layout.createSequentialGroup()
-                                .addComponent(jLabel7)
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                .addComponent(pwdStaffPassword, javax.swing.GroupLayout.PREFERRED_SIZE, 176, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                        .addGap(98, 98, 98))
-                    .addGroup(jPanel1Layout.createSequentialGroup()
-                        .addContainerGap()
-                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                                .addComponent(jLabel3)
-                                .addComponent(jLabel6))
-                            .addComponent(jLabel11, javax.swing.GroupLayout.PREFERRED_SIZE, 34, javax.swing.GroupLayout.PREFERRED_SIZE))
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(txtStaffName)
-                            .addGroup(jPanel1Layout.createSequentialGroup()
-                                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                    .addComponent(txtStaffPhone, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                    .addComponent(cmbStaffRole, javax.swing.GroupLayout.PREFERRED_SIZE, 201, javax.swing.GroupLayout.PREFERRED_SIZE))
-                                .addGap(0, 0, Short.MAX_VALUE)))))
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
-            .addGroup(jPanel1Layout.createSequentialGroup()
-                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(jPanel1Layout.createSequentialGroup()
-                        .addComponent(btnAddStaff)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                        .addComponent(btnUpdateStaff)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(btnDeleteStaff)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(btnClearStaff))
-                    .addGroup(jPanel1Layout.createSequentialGroup()
-                        .addContainerGap()
-                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 344, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addGroup(jPanel1Layout.createSequentialGroup()
-                                .addComponent(jLabel8)
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                .addComponent(txtSearchStaff, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                .addComponent(btnSearchStaff)))))
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
-        );
-        jPanel1Layout.setVerticalGroup(
-            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel1Layout.createSequentialGroup()
-                .addContainerGap()
-                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jLabel1)
-                    .addComponent(txtStaffId, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jLabel3)
-                    .addComponent(txtStaffName, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(jLabel2)
-                    .addGroup(jPanel1Layout.createSequentialGroup()
-                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                            .addComponent(jLabel6)
-                            .addComponent(txtStaffPhone, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                            .addComponent(jLabel10)
-                            .addComponent(txtStaffEmail, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jLabel11)
-                    .addComponent(cmbStaffRole, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(6, 6, 6)
-                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(jLabel5)
-                    .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(jLabel7)
-                        .addComponent(pwdStaffPassword, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(btnAddStaff)
-                    .addComponent(btnUpdateStaff)
-                    .addComponent(btnDeleteStaff)
-                    .addComponent(btnClearStaff))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jLabel8)
-                    .addComponent(txtSearchStaff, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(btnSearchStaff))
-                .addGap(37, 37, 37)
-                .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 147, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addComponent(jLabel4))
-        );
-
+        jPanel1Layout.setHorizontalGroup(jPanel1Layout.createSequentialGroup()
+            .addGap(20, 20, 20)
+            .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                .addGroup(jPanel1Layout.createSequentialGroup()
+                    .addComponent(jLabel8, -2, javax.swing.GroupLayout.DEFAULT_SIZE, -2)
+                    .addGap(10, 10, 10)
+                    .addComponent(txtSearchStaff, 100, 300, Short.MAX_VALUE)
+                    .addGap(15, 15, 15)
+                    .addComponent(btnSearchStaff, -2, 110, -2)
+                    .addGap(10, 10, 10)
+                    .addComponent(btnResetStaffSearch, -2, 110, -2))
+                .addComponent(lblStaffRecords, -2, javax.swing.GroupLayout.DEFAULT_SIZE, -2)
+                .addComponent(jScrollPane1, 200, 800, Short.MAX_VALUE)
+                .addComponent(lblStaffDetails, -2, javax.swing.GroupLayout.DEFAULT_SIZE, -2)
+                .addGroup(jPanel1Layout.createSequentialGroup()
+                    .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addComponent(jLabel1, -2, 92, -2)
+                        .addComponent(jLabel6, -2, 92, -2)
+                        .addComponent(jLabel11, -2, 92, -2))
+                    .addGap(10, 10, 10)
+                    .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addComponent(txtStaffId, 100, 250, Short.MAX_VALUE)
+                        .addComponent(txtStaffPhone, 100, 250, Short.MAX_VALUE)
+                        .addComponent(cmbStaffRole, 100, 250, Short.MAX_VALUE))
+                    .addGap(24, 24, 24)
+                    .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addComponent(jLabel3, -2, 75, -2)
+                        .addComponent(jLabel10, -2, 75, -2)
+                        .addComponent(jLabel7, -2, 75, -2))
+                    .addGap(10, 10, 10)
+                    .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addComponent(txtStaffName, 100, 250, Short.MAX_VALUE)
+                        .addComponent(txtStaffEmail, 100, 250, Short.MAX_VALUE)
+                        .addComponent(pwdStaffPassword, 100, 250, Short.MAX_VALUE)))
+                .addGroup(jPanel1Layout.createSequentialGroup()
+                    .addGap(0, 0, Short.MAX_VALUE)
+                    .addComponent(btnAddStaff, -2, 110, -2)
+                    .addGap(10, 10, 10)
+                    .addComponent(btnUpdateStaff, -2, 110, -2)
+                    .addGap(10, 10, 10)
+                    .addComponent(btnDeleteStaff, -2, 110, -2)
+                    .addGap(10, 10, 10)
+                    .addComponent(btnClearStaff, -2, 110, -2)))
+            .addGap(20, 20, 20));
+        jPanel1Layout.setVerticalGroup(jPanel1Layout.createSequentialGroup()
+            .addGap(20, 20, 20)
+            .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                .addComponent(jLabel8, -2, 34, -2)
+                .addComponent(txtSearchStaff, -2, 34, -2)
+                .addComponent(btnSearchStaff, -2, 34, -2)
+                .addComponent(btnResetStaffSearch, -2, 34, -2))
+            .addGap(15, 15, 15)
+            .addComponent(lblStaffRecords, -2, javax.swing.GroupLayout.DEFAULT_SIZE, -2)
+            .addGap(6, 6, 6)
+            .addComponent(jScrollPane1, 100, 200, Short.MAX_VALUE)
+            .addGap(15, 15, 15)
+            .addComponent(lblStaffDetails, -2, javax.swing.GroupLayout.DEFAULT_SIZE, -2)
+            .addGap(8, 8, 8)
+            .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                .addComponent(jLabel1, -2, 34, -2)
+                .addComponent(txtStaffId, -2, 34, -2)
+                .addComponent(jLabel3, -2, 34, -2)
+                .addComponent(txtStaffName, -2, 34, -2))
+            .addGap(10, 10, 10)
+            .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                .addComponent(jLabel6, -2, 34, -2)
+                .addComponent(txtStaffPhone, -2, 34, -2)
+                .addComponent(jLabel10, -2, 34, -2)
+                .addComponent(txtStaffEmail, -2, 34, -2))
+            .addGap(10, 10, 10)
+            .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                .addComponent(jLabel11, -2, 34, -2)
+                .addComponent(cmbStaffRole, -2, 34, -2)
+                .addComponent(jLabel7, -2, 34, -2)
+                .addComponent(pwdStaffPassword, -2, 34, -2))
+            .addGap(15, 15, 15)
+            .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                .addComponent(btnAddStaff, -2, 34, -2)
+                .addComponent(btnUpdateStaff, -2, 34, -2)
+                .addComponent(btnDeleteStaff, -2, 34, -2)
+                .addComponent(btnClearStaff, -2, 34, -2))
+            .addGap(20, 20, 20));
         jTabbedPane1.addTab("Manage Staff", jPanel1);
-
-        lblStudentId.setText("Student ID:");
-
-        lblStudentName.setText("Name:");
-
-        lblStudentPhone.setText("Phone:");
-
-        lblStudentEmail.setText("Email:");
-
-        txtStudentEmail.addActionListener(this::txtStudentEmailActionPerformed);
-
-        jLabel12.setText("Password:");
-
-        btnAddStudent.setText("Add");
-        btnAddStudent.addActionListener(this::btnAddStudentActionPerformed);
-
-        btnUpdateStudent.setText("Update");
-        btnUpdateStudent.addActionListener(this::btnUpdateStudentActionPerformed);
-
-        btnDeleteStudent.setText("Delete");
-        btnDeleteStudent.addActionListener(this::btnDeleteStudentActionPerformed);
-
-        btnClearStudent.setText("Clear");
-        btnClearStudent.addActionListener(this::btnClearStudentActionPerformed);
-
-        jLabel13.setText("Search:");
-
-        txtSearchStudent.setColumns(15);
-
-        btnSearchStudent.setText("Search");
-        btnSearchStudent.addActionListener(this::btnSearchStudentActionPerformed);
-
-        tblStudent.setModel(new javax.swing.table.DefaultTableModel(
-            new Object [][] {
-
-            },
-            new String [] {
-                "Student ID", "Name", "Phone", "Email"
-            }
-        ) {
-            Class[] types = new Class [] {
-                java.lang.String.class, java.lang.String.class, java.lang.String.class, java.lang.String.class
-            };
-            boolean[] canEdit = new boolean [] {
-                false, false, false, false
-            };
-
-            public Class getColumnClass(int columnIndex) {
-                return types [columnIndex];
-            }
-
-            public boolean isCellEditable(int rowIndex, int columnIndex) {
-                return canEdit [columnIndex];
-            }
-        });
-        tblStudent.addMouseListener(new java.awt.event.MouseAdapter() {
-            public void mouseClicked(java.awt.event.MouseEvent evt) {
-                tblStudentMouseClicked(evt);
-            }
-        });
-        jScrollPane2.setViewportView(tblStudent);
-
         javax.swing.GroupLayout jPanel2Layout = new javax.swing.GroupLayout(jPanel2);
         jPanel2.setLayout(jPanel2Layout);
-        jPanel2Layout.setHorizontalGroup(
-            jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel2Layout.createSequentialGroup()
-                .addContainerGap()
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(jPanel2Layout.createSequentialGroup()
-                        .addComponent(jLabel9)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                                .addGroup(jPanel2Layout.createSequentialGroup()
-                                    .addComponent(jLabel12)
-                                    .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                    .addComponent(pwdStudentPassword))
-                                .addGroup(jPanel2Layout.createSequentialGroup()
-                                    .addComponent(lblStudentEmail)
-                                    .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                    .addComponent(txtStudentEmail))
-                                .addGroup(jPanel2Layout.createSequentialGroup()
-                                    .addComponent(lblStudentPhone)
-                                    .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                    .addComponent(txtStudentPhone))
-                                .addGroup(jPanel2Layout.createSequentialGroup()
-                                    .addComponent(lblStudentName)
-                                    .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                    .addComponent(txtStudentName))
-                                .addGroup(jPanel2Layout.createSequentialGroup()
-                                    .addComponent(lblStudentId)
-                                    .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                    .addComponent(txtStudentId, javax.swing.GroupLayout.PREFERRED_SIZE, 192, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                            .addGroup(jPanel2Layout.createSequentialGroup()
-                                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
-                                    .addGroup(jPanel2Layout.createSequentialGroup()
-                                        .addGap(6, 6, 6)
-                                        .addComponent(jLabel13)
-                                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                        .addComponent(txtSearchStudent))
-                                    .addGroup(jPanel2Layout.createSequentialGroup()
-                                        .addComponent(btnAddStudent)
-                                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                        .addComponent(btnUpdateStudent)
-                                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                        .addComponent(btnDeleteStudent)))
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                    .addComponent(btnClearStudent)
-                                    .addComponent(btnSearchStudent)))))
-                    .addComponent(jScrollPane2, javax.swing.GroupLayout.PREFERRED_SIZE, 361, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addContainerGap(47, Short.MAX_VALUE))
-        );
-        jPanel2Layout.setVerticalGroup(
-            jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel2Layout.createSequentialGroup()
-                .addContainerGap()
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(lblStudentId)
-                        .addComponent(txtStudentId, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addComponent(jLabel9))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(lblStudentName)
-                    .addComponent(txtStudentName, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(lblStudentPhone)
-                    .addComponent(txtStudentPhone, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(lblStudentEmail)
-                    .addComponent(txtStudentEmail, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jLabel12)
-                    .addComponent(pwdStudentPassword, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(btnAddStudent)
-                    .addComponent(btnUpdateStudent, javax.swing.GroupLayout.PREFERRED_SIZE, 23, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(btnDeleteStudent, javax.swing.GroupLayout.PREFERRED_SIZE, 23, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(btnClearStudent))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jLabel13)
-                    .addComponent(txtSearchStudent, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(btnSearchStudent))
-                .addGap(18, 18, 18)
-                .addComponent(jScrollPane2, javax.swing.GroupLayout.PREFERRED_SIZE, 402, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(630, Short.MAX_VALUE))
-        );
-
+        jPanel2Layout.setHorizontalGroup(jPanel2Layout.createSequentialGroup()
+            .addGap(20, 20, 20)
+            .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                .addGroup(jPanel2Layout.createSequentialGroup()
+                    .addComponent(jLabel13, -2, javax.swing.GroupLayout.DEFAULT_SIZE, -2)
+                    .addGap(10, 10, 10)
+                    .addComponent(txtSearchStudent, 100, 300, Short.MAX_VALUE)
+                    .addGap(15, 15, 15)
+                    .addComponent(btnSearchStudent, -2, 110, -2)
+                    .addGap(10, 10, 10)
+                    .addComponent(btnResetStudentSearch, -2, 110, -2))
+                .addComponent(lblStudentRecords, -2, javax.swing.GroupLayout.DEFAULT_SIZE, -2)
+                .addComponent(jScrollPane2, 200, 800, Short.MAX_VALUE)
+                .addComponent(lblStudentDetails, -2, javax.swing.GroupLayout.DEFAULT_SIZE, -2)
+                .addGroup(jPanel2Layout.createSequentialGroup()
+                    .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addComponent(lblStudentId, -2, 92, -2)
+                        .addComponent(lblStudentPhone, -2, 92, -2)
+                        .addComponent(jLabel12, -2, 92, -2))
+                    .addGap(10, 10, 10)
+                    .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addComponent(txtStudentId, 100, 250, Short.MAX_VALUE)
+                        .addComponent(txtStudentPhone, 100, 250, Short.MAX_VALUE)
+                        .addComponent(pwdStudentPassword, 100, 250, Short.MAX_VALUE))
+                    .addGap(24, 24, 24)
+                    .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addComponent(lblStudentName, -2, 75, -2)
+                        .addComponent(lblStudentEmail, -2, 75, -2))
+                    .addGap(10, 10, 10)
+                    .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addComponent(txtStudentName, 100, 250, Short.MAX_VALUE)
+                        .addComponent(txtStudentEmail, 100, 250, Short.MAX_VALUE)))
+                .addGroup(jPanel2Layout.createSequentialGroup()
+                    .addGap(0, 0, Short.MAX_VALUE)
+                    .addComponent(btnAddStudent, -2, 110, -2)
+                    .addGap(10, 10, 10)
+                    .addComponent(btnUpdateStudent, -2, 110, -2)
+                    .addGap(10, 10, 10)
+                    .addComponent(btnDeleteStudent, -2, 110, -2)
+                    .addGap(10, 10, 10)
+                    .addComponent(btnClearStudent, -2, 110, -2)))
+            .addGap(20, 20, 20));
+        jPanel2Layout.setVerticalGroup(jPanel2Layout.createSequentialGroup()
+            .addGap(20, 20, 20)
+            .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                .addComponent(jLabel13, -2, 34, -2)
+                .addComponent(txtSearchStudent, -2, 34, -2)
+                .addComponent(btnSearchStudent, -2, 34, -2)
+                .addComponent(btnResetStudentSearch, -2, 34, -2))
+            .addGap(15, 15, 15)
+            .addComponent(lblStudentRecords, -2, javax.swing.GroupLayout.DEFAULT_SIZE, -2)
+            .addGap(6, 6, 6)
+            .addComponent(jScrollPane2, 100, 200, Short.MAX_VALUE)
+            .addGap(15, 15, 15)
+            .addComponent(lblStudentDetails, -2, javax.swing.GroupLayout.DEFAULT_SIZE, -2)
+            .addGap(8, 8, 8)
+            .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                .addComponent(lblStudentId, -2, 34, -2)
+                .addComponent(txtStudentId, -2, 34, -2)
+                .addComponent(lblStudentName, -2, 34, -2)
+                .addComponent(txtStudentName, -2, 34, -2))
+            .addGap(10, 10, 10)
+            .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                .addComponent(lblStudentPhone, -2, 34, -2)
+                .addComponent(txtStudentPhone, -2, 34, -2)
+                .addComponent(lblStudentEmail, -2, 34, -2)
+                .addComponent(txtStudentEmail, -2, 34, -2))
+            .addGap(10, 10, 10)
+            .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                .addComponent(jLabel12, -2, 34, -2)
+                .addComponent(pwdStudentPassword, -2, 34, -2))
+            .addGap(15, 15, 15)
+            .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                .addComponent(btnAddStudent, -2, 34, -2)
+                .addComponent(btnUpdateStudent, -2, 34, -2)
+                .addComponent(btnDeleteStudent, -2, 34, -2)
+                .addComponent(btnClearStudent, -2, 34, -2))
+            .addGap(20, 20, 20));
         jTabbedPane1.addTab("Manage Students", jPanel2);
-
-        lblPaymentStudentId.setText("Student ID:");
-
-        txtPaymentStudentId.setColumns(15);
-
-        btnSearchPayment.setText("Search");
-        btnSearchPayment.addActionListener(this::btnSearchPaymentActionPerformed);
-
-        btnResetPayment.setText("Reset");
-        btnResetPayment.addActionListener(this::btnResetPaymentActionPerformed);
-
-        btnRefreshPayment.setText("Refresh");
-        btnRefreshPayment.addActionListener(this::btnRefreshPaymentActionPerformed);
-
-        tblPayment.setModel(new javax.swing.table.DefaultTableModel(
-            new Object [][] {
-                {null, null, null, null, null},
-                {null, null, null, null, null},
-                {null, null, null, null, null},
-                {null, null, null, null, null}
-            },
-            new String [] {
-                "Payment ID", "Student ID", "Booking ID", "Amount", "Payment Date"
-            }
-        ) {
-            Class[] types = new Class [] {
-                java.lang.String.class, java.lang.String.class, java.lang.String.class, java.lang.String.class, java.lang.String.class
-            };
-            boolean[] canEdit = new boolean [] {
-                false, false, false, false, false
-            };
-
-            public Class getColumnClass(int columnIndex) {
-                return types [columnIndex];
-            }
-
-            public boolean isCellEditable(int rowIndex, int columnIndex) {
-                return canEdit [columnIndex];
-            }
-        });
-        jScrollPane3.setViewportView(tblPayment);
-
         javax.swing.GroupLayout jPanel3Layout = new javax.swing.GroupLayout(jPanel3);
         jPanel3.setLayout(jPanel3Layout);
-        jPanel3Layout.setHorizontalGroup(
-            jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel3Layout.createSequentialGroup()
-                .addContainerGap()
-                .addComponent(lblPaymentStudentId)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(txtPaymentStudentId, javax.swing.GroupLayout.PREFERRED_SIZE, 202, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
-            .addGroup(jPanel3Layout.createSequentialGroup()
-                .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(btnSearchPayment)
-                    .addComponent(btnResetPayment)
-                    .addComponent(btnRefreshPayment)
-                    .addComponent(jScrollPane3, javax.swing.GroupLayout.PREFERRED_SIZE, 389, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(0, 25, Short.MAX_VALUE))
-        );
-        jPanel3Layout.setVerticalGroup(
-            jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel3Layout.createSequentialGroup()
-                .addContainerGap()
-                .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(lblPaymentStudentId)
-                    .addComponent(txtPaymentStudentId, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(btnSearchPayment)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(btnResetPayment, javax.swing.GroupLayout.PREFERRED_SIZE, 23, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(btnRefreshPayment)
-                .addGap(18, 18, 18)
-                .addComponent(jScrollPane3, javax.swing.GroupLayout.PREFERRED_SIZE, 402, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(729, Short.MAX_VALUE))
-        );
-
+        jPanel3Layout.setHorizontalGroup(jPanel3Layout.createSequentialGroup()
+            .addGap(20, 20, 20)
+            .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                .addGroup(jPanel3Layout.createSequentialGroup()
+                    .addComponent(lblPaymentStudentId, -2, javax.swing.GroupLayout.DEFAULT_SIZE, -2)
+                    .addGap(10, 10, 10)
+                    .addComponent(txtPaymentStudentId, 100, 260, Short.MAX_VALUE)
+                    .addGap(15, 15, 15)
+                    .addComponent(btnSearchPayment, -2, 110, -2)
+                    .addGap(10, 10, 10)
+                    .addComponent(btnResetPayment, -2, 110, -2)
+                    .addGap(10, 10, 10)
+                    .addComponent(btnRefreshPayment, -2, 110, -2))
+                .addComponent(lblPaymentRecords, -2, javax.swing.GroupLayout.DEFAULT_SIZE, -2)
+                .addComponent(jScrollPane3, 200, 800, Short.MAX_VALUE))
+            .addGap(20, 20, 20));
+        jPanel3Layout.setVerticalGroup(jPanel3Layout.createSequentialGroup()
+            .addGap(20, 20, 20)
+            .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                .addComponent(lblPaymentStudentId, -2, 34, -2)
+                .addComponent(txtPaymentStudentId, -2, 34, -2)
+                .addComponent(btnSearchPayment, -2, 34, -2)
+                .addComponent(btnResetPayment, -2, 34, -2)
+                .addComponent(btnRefreshPayment, -2, 34, -2))
+            .addGap(15, 15, 15)
+            .addComponent(lblPaymentRecords, -2, javax.swing.GroupLayout.DEFAULT_SIZE, -2)
+            .addGap(6, 6, 6)
+            .addComponent(jScrollPane3, 180, 400, Short.MAX_VALUE)
+            .addGap(20, 20, 20));
         jTabbedPane1.addTab("Payment Records", jPanel3);
-
-        getContentPane().add(jTabbedPane1, java.awt.BorderLayout.CENTER);
-
+        javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
+        getContentPane().setLayout(layout);
+        layout.setHorizontalGroup(layout.createSequentialGroup()
+            .addGap(20, 20, 20)
+            .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                .addGroup(layout.createSequentialGroup()
+                    .addComponent(lblWelcome, -2, javax.swing.GroupLayout.DEFAULT_SIZE, -2)
+                    .addGap(0, 0, Short.MAX_VALUE)
+                    .addComponent(btnLogout, -2, 140, -2))
+                .addComponent(jTabbedPane1, 800, 860, Short.MAX_VALUE))
+            .addGap(20, 20, 20));
+        layout.setVerticalGroup(layout.createSequentialGroup()
+            .addGap(20, 20, 20)
+            .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                .addComponent(lblWelcome, -2, javax.swing.GroupLayout.DEFAULT_SIZE, -2)
+                .addComponent(btnLogout, -2, 34, -2))
+            .addGap(15, 15, 15)
+            .addComponent(jTabbedPane1, 550, 550, Short.MAX_VALUE)
+            .addGap(20, 20, 20));
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
@@ -1001,6 +942,21 @@ try {
     /**
      * @param args the command line arguments
      */
+    private void btnLogoutActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnLogoutActionPerformed
+        new sdams.LoginFrame().setVisible(true);
+        dispose();
+    }//GEN-LAST:event_btnLogoutActionPerformed
+
+    private void btnResetStaffSearchActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnResetStaffSearchActionPerformed
+        txtSearchStaff.setText("");
+        btnSearchStaffActionPerformed(evt);
+    }//GEN-LAST:event_btnResetStaffSearchActionPerformed
+
+    private void btnResetStudentSearchActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnResetStudentSearchActionPerformed
+        txtSearchStudent.setText("");
+        btnSearchStudentActionPerformed(evt);
+    }//GEN-LAST:event_btnResetStudentSearchActionPerformed
+
     public static void main(String args[]) {
         /* Set the Nimbus look and feel */
         //<editor-fold defaultstate="collapsed" desc=" Look and feel setting code (optional) ">
@@ -1024,61 +980,65 @@ try {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JButton btnAddStaff;
-    private javax.swing.JButton btnAddStudent;
-    private javax.swing.JButton btnClearStaff;
-    private javax.swing.JButton btnClearStudent;
-    private javax.swing.JButton btnDeleteStaff;
-    private javax.swing.JButton btnDeleteStudent;
-    private javax.swing.JButton btnRefreshPayment;
-    private javax.swing.JButton btnResetPayment;
-    private javax.swing.JButton btnSearchPayment;
-    private javax.swing.JButton btnSearchStaff;
-    private javax.swing.JButton btnSearchStudent;
-    private javax.swing.JButton btnUpdateStaff;
-    private javax.swing.JButton btnUpdateStudent;
-    private javax.swing.JComboBox<String> cmbStaffRole;
-    private javax.swing.JLabel jLabel1;
-    private javax.swing.JLabel jLabel10;
-    private javax.swing.JLabel jLabel11;
-    private javax.swing.JLabel jLabel12;
-    private javax.swing.JLabel jLabel13;
-    private javax.swing.JLabel jLabel14;
-    private javax.swing.JLabel jLabel2;
-    private javax.swing.JLabel jLabel3;
-    private javax.swing.JLabel jLabel4;
-    private javax.swing.JLabel jLabel5;
-    private javax.swing.JLabel jLabel6;
-    private javax.swing.JLabel jLabel7;
-    private javax.swing.JLabel jLabel8;
-    private javax.swing.JLabel jLabel9;
-    private javax.swing.JPanel jPanel1;
-    private javax.swing.JPanel jPanel2;
-    private javax.swing.JPanel jPanel3;
-    private javax.swing.JScrollPane jScrollPane1;
-    private javax.swing.JScrollPane jScrollPane2;
-    private javax.swing.JScrollPane jScrollPane3;
+    private javax.swing.JLabel lblWelcome;
+    private javax.swing.JButton btnLogout;
     private javax.swing.JTabbedPane jTabbedPane1;
-    private javax.swing.JLabel lblPaymentStudentId;
-    private javax.swing.JLabel lblStudentEmail;
-    private javax.swing.JLabel lblStudentId;
-    private javax.swing.JLabel lblStudentName;
-    private javax.swing.JLabel lblStudentPhone;
-    private javax.swing.JPasswordField pwdStaffPassword;
-    private javax.swing.JPasswordField pwdStudentPassword;
-    private javax.swing.JTable tblPayment;
-    private javax.swing.JTable tblStaff;
-    private javax.swing.JTable tblStudent;
-    private javax.swing.JTextField txtPaymentStudentId;
+    private javax.swing.JPanel jPanel1;
+    private javax.swing.JLabel jLabel8;
     private javax.swing.JTextField txtSearchStaff;
-    private javax.swing.JTextField txtSearchStudent;
-    private javax.swing.JTextField txtStaffEmail;
+    private javax.swing.JButton btnSearchStaff;
+    private javax.swing.JButton btnResetStaffSearch;
+    private javax.swing.JLabel lblStaffRecords;
+    private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JTable tblStaff;
+    private javax.swing.JLabel lblStaffDetails;
+    private javax.swing.JLabel jLabel1;
     private javax.swing.JTextField txtStaffId;
+    private javax.swing.JLabel jLabel3;
     private javax.swing.JTextField txtStaffName;
+    private javax.swing.JLabel jLabel6;
     private javax.swing.JTextField txtStaffPhone;
-    private javax.swing.JTextField txtStudentEmail;
+    private javax.swing.JLabel jLabel10;
+    private javax.swing.JTextField txtStaffEmail;
+    private javax.swing.JLabel jLabel11;
+    private javax.swing.JComboBox<String> cmbStaffRole;
+    private javax.swing.JLabel jLabel7;
+    private javax.swing.JPasswordField pwdStaffPassword;
+    private javax.swing.JButton btnAddStaff;
+    private javax.swing.JButton btnUpdateStaff;
+    private javax.swing.JButton btnDeleteStaff;
+    private javax.swing.JButton btnClearStaff;
+    private javax.swing.JPanel jPanel2;
+    private javax.swing.JLabel jLabel13;
+    private javax.swing.JTextField txtSearchStudent;
+    private javax.swing.JButton btnSearchStudent;
+    private javax.swing.JButton btnResetStudentSearch;
+    private javax.swing.JLabel lblStudentRecords;
+    private javax.swing.JScrollPane jScrollPane2;
+    private javax.swing.JTable tblStudent;
+    private javax.swing.JLabel lblStudentDetails;
+    private javax.swing.JLabel lblStudentId;
     private javax.swing.JTextField txtStudentId;
+    private javax.swing.JLabel lblStudentName;
     private javax.swing.JTextField txtStudentName;
+    private javax.swing.JLabel lblStudentPhone;
     private javax.swing.JTextField txtStudentPhone;
+    private javax.swing.JLabel lblStudentEmail;
+    private javax.swing.JTextField txtStudentEmail;
+    private javax.swing.JLabel jLabel12;
+    private javax.swing.JPasswordField pwdStudentPassword;
+    private javax.swing.JButton btnAddStudent;
+    private javax.swing.JButton btnUpdateStudent;
+    private javax.swing.JButton btnDeleteStudent;
+    private javax.swing.JButton btnClearStudent;
+    private javax.swing.JPanel jPanel3;
+    private javax.swing.JLabel lblPaymentStudentId;
+    private javax.swing.JTextField txtPaymentStudentId;
+    private javax.swing.JButton btnSearchPayment;
+    private javax.swing.JButton btnResetPayment;
+    private javax.swing.JButton btnRefreshPayment;
+    private javax.swing.JLabel lblPaymentRecords;
+    private javax.swing.JScrollPane jScrollPane3;
+    private javax.swing.JTable tblPayment;
     // End of variables declaration//GEN-END:variables
 }

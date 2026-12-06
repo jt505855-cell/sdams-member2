@@ -11,6 +11,6 @@ public final class Administrator extends User {
 
     @Override
     public JFrame createMenuFrame() {
-        return new AdministratorFrame();
+        return new AdministratorFrame(this);
     }
 }

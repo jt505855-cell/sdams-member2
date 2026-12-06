@@ -1,702 +1,892 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 
 <Form version="1.3" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
-  <NonVisualComponents>
-    <Component class="javax.swing.JLabel" name="jLabel14">
-      <Properties>
-        <Property name="text" type="java.lang.String" value="jLabel14"/>
-      </Properties>
-    </Component>
-  </NonVisualComponents>
   <Properties>
-    <Property name="defaultCloseOperation" type="int" value="3"/>
+    <Property name="defaultCloseOperation" type="int" value="3" />
+    <Property name="title" type="java.lang.String" value="Administrator Dashboard" />
   </Properties>
   <SyntheticProperties>
-    <SyntheticProperty name="formSizePolicy" type="int" value="1"/>
-    <SyntheticProperty name="generateCenter" type="boolean" value="false"/>
+    <SyntheticProperty name="formSizePolicy" type="int" value="1" />
+    <SyntheticProperty name="generateCenter" type="boolean" value="false" />
   </SyntheticProperties>
   <AuxValues>
-    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0"/>
-    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false"/>
-    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true"/>
-    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false"/>
-    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false"/>
-    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1"/>
-    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="3"/>
-    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false"/>
-    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2"/>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0" />
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true" />
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1" />
+    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="3" />
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2" />
   </AuxValues>
-
-  <Layout class="org.netbeans.modules.form.compat2.layouts.DesignBorderLayout"/>
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="102" attributes="0">
+        <EmptySpace min="20" pref="20" max="20" attributes="0" />
+        <Group type="103" attributes="0" groupAlignment="0">
+          <Group type="102" attributes="0">
+            <Component id="lblWelcome" min="-2" max="-2" attributes="0" />
+            <EmptySpace min="0" pref="0" max="32767" attributes="0" />
+            <Component id="btnLogout" min="-2" max="-2" attributes="0" pref="140" />
+          </Group>
+          <Component id="jTabbedPane1" min="800" max="32767" attributes="0" pref="860" />
+        </Group>
+        <EmptySpace min="20" pref="20" max="20" attributes="0" />
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="102" attributes="0">
+        <EmptySpace min="20" pref="20" max="20" attributes="0" />
+        <Group type="103" attributes="0" groupAlignment="3">
+          <Component id="lblWelcome" min="-2" max="-2" attributes="0" />
+          <Component id="btnLogout" min="-2" max="-2" attributes="0" pref="34" />
+        </Group>
+        <EmptySpace min="15" pref="15" max="15" attributes="0" />
+        <Component id="jTabbedPane1" min="550" max="32767" attributes="0" pref="550" />
+        <EmptySpace min="20" pref="20" max="20" attributes="0" />
+      </Group>
+    </DimensionLayout>
+  </Layout>
   <SubComponents>
+    <Component class="javax.swing.JLabel" name="lblWelcome">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Welcome, Administrator" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="SansSerif" size="20" style="1" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnLogout">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Logout" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="SansSerif" size="14" style="0" />
+        </Property>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnLogoutActionPerformed" />
+      </Events>
+    </Component>
     <Container class="javax.swing.JTabbedPane" name="jTabbedPane1">
-      <Constraints>
-        <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.DesignBorderLayout" value="org.netbeans.modules.form.compat2.layouts.DesignBorderLayout$BorderConstraintsDescription">
-          <BorderConstraints direction="Center"/>
-        </Constraint>
-      </Constraints>
-
-      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout"/>
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="SansSerif" size="14" style="0" />
+        </Property>
+      </Properties>
       <SubComponents>
         <Container class="javax.swing.JPanel" name="jPanel1">
           <Constraints>
             <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout" value="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout$JTabbedPaneConstraintsDescription">
               <JTabbedPaneConstraints tabName="Manage Staff">
-                <Property name="tabTitle" type="java.lang.String" value="Manage Staff"/>
+                <Property name="tabTitle" type="java.lang.String" value="Manage Staff" />
               </JTabbedPaneConstraints>
             </Constraint>
           </Constraints>
-
           <Layout>
             <DimensionLayout dim="0">
-              <Group type="103" groupAlignment="0" attributes="0">
+              <Group type="102" attributes="0">
+                <EmptySpace min="20" pref="20" max="20" attributes="0" />
+                <Group type="103" attributes="0" groupAlignment="0">
                   <Group type="102" attributes="0">
-                      <Group type="103" groupAlignment="0" attributes="0">
-                          <Group type="102" alignment="0" attributes="0">
-                              <EmptySpace min="-2" pref="6" max="-2" attributes="0"/>
-                              <Group type="103" groupAlignment="0" attributes="0">
-                                  <Group type="102" attributes="0">
-                                      <Group type="103" groupAlignment="0" attributes="0">
-                                          <Group type="102" attributes="0">
-                                              <Component id="jLabel2" min="-2" max="-2" attributes="0"/>
-                                              <EmptySpace min="-2" pref="71" max="-2" attributes="0"/>
-                                              <Component id="jLabel5" min="-2" max="-2" attributes="0"/>
-                                          </Group>
-                                          <Group type="102" alignment="0" attributes="0">
-                                              <Component id="jLabel10" min="-2" max="-2" attributes="0"/>
-                                              <EmptySpace type="unrelated" max="-2" attributes="0"/>
-                                              <Component id="txtStaffEmail" min="-2" pref="201" max="-2" attributes="0"/>
-                                          </Group>
-                                      </Group>
-                                      <EmptySpace min="-2" max="-2" attributes="0"/>
-                                      <Component id="jLabel4" min="-2" max="-2" attributes="0"/>
-                                  </Group>
-                                  <Group type="102" attributes="0">
-                                      <Component id="jLabel1" min="-2" max="-2" attributes="0"/>
-                                      <EmptySpace max="-2" attributes="0"/>
-                                      <Component id="txtStaffId" min="-2" pref="184" max="-2" attributes="0"/>
-                                  </Group>
-                                  <Group type="102" alignment="0" attributes="0">
-                                      <Component id="jLabel7" min="-2" max="-2" attributes="0"/>
-                                      <EmptySpace max="-2" attributes="0"/>
-                                      <Component id="pwdStaffPassword" min="-2" pref="176" max="-2" attributes="0"/>
-                                  </Group>
-                              </Group>
-                              <EmptySpace min="-2" pref="98" max="-2" attributes="0"/>
-                          </Group>
-                          <Group type="102" alignment="0" attributes="0">
-                              <EmptySpace max="-2" attributes="0"/>
-                              <Group type="103" groupAlignment="0" attributes="0">
-                                  <Group type="103" groupAlignment="1" attributes="0">
-                                      <Component id="jLabel3" min="-2" max="-2" attributes="0"/>
-                                      <Component id="jLabel6" min="-2" max="-2" attributes="0"/>
-                                  </Group>
-                                  <Component id="jLabel11" alignment="0" min="-2" pref="34" max="-2" attributes="0"/>
-                              </Group>
-                              <EmptySpace max="-2" attributes="0"/>
-                              <Group type="103" groupAlignment="0" attributes="0">
-                                  <Component id="txtStaffName" max="32767" attributes="0"/>
-                                  <Group type="102" attributes="0">
-                                      <Group type="103" groupAlignment="0" attributes="0">
-                                          <Component id="txtStaffPhone" min="-2" pref="190" max="-2" attributes="0"/>
-                                          <Component id="cmbStaffRole" alignment="0" min="-2" pref="201" max="-2" attributes="0"/>
-                                      </Group>
-                                      <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
-                                  </Group>
-                              </Group>
-                          </Group>
-                      </Group>
-                      <EmptySpace max="32767" attributes="0"/>
+                    <Component id="jLabel8" min="-2" max="-2" attributes="0" />
+                    <EmptySpace min="10" pref="10" max="10" attributes="0" />
+                    <Component id="txtSearchStaff" min="100" max="32767" attributes="0" pref="300" />
+                    <EmptySpace min="15" pref="15" max="15" attributes="0" />
+                    <Component id="btnSearchStaff" min="-2" max="-2" attributes="0" pref="110" />
+                    <EmptySpace min="10" pref="10" max="10" attributes="0" />
+                    <Component id="btnResetStaffSearch" min="-2" max="-2" attributes="0" pref="110" />
+                  </Group>
+                  <Component id="lblStaffRecords" min="-2" max="-2" attributes="0" />
+                  <Component id="jScrollPane1" min="200" max="32767" attributes="0" pref="800" />
+                  <Component id="lblStaffDetails" min="-2" max="-2" attributes="0" />
+                  <Group type="102" attributes="0">
+                    <Group type="103" attributes="0" groupAlignment="0">
+                      <Component id="jLabel1" min="-2" max="-2" attributes="0" pref="92" />
+                      <Component id="jLabel6" min="-2" max="-2" attributes="0" pref="92" />
+                      <Component id="jLabel11" min="-2" max="-2" attributes="0" pref="92" />
+                    </Group>
+                    <EmptySpace min="10" pref="10" max="10" attributes="0" />
+                    <Group type="103" attributes="0" groupAlignment="0">
+                      <Component id="txtStaffId" min="100" max="32767" attributes="0" pref="250" />
+                      <Component id="txtStaffPhone" min="100" max="32767" attributes="0" pref="250" />
+                      <Component id="cmbStaffRole" min="100" max="32767" attributes="0" pref="250" />
+                    </Group>
+                    <EmptySpace min="24" pref="24" max="24" attributes="0" />
+                    <Group type="103" attributes="0" groupAlignment="0">
+                      <Component id="jLabel3" min="-2" max="-2" attributes="0" pref="75" />
+                      <Component id="jLabel10" min="-2" max="-2" attributes="0" pref="75" />
+                      <Component id="jLabel7" min="-2" max="-2" attributes="0" pref="75" />
+                    </Group>
+                    <EmptySpace min="10" pref="10" max="10" attributes="0" />
+                    <Group type="103" attributes="0" groupAlignment="0">
+                      <Component id="txtStaffName" min="100" max="32767" attributes="0" pref="250" />
+                      <Component id="txtStaffEmail" min="100" max="32767" attributes="0" pref="250" />
+                      <Component id="pwdStaffPassword" min="100" max="32767" attributes="0" pref="250" />
+                    </Group>
                   </Group>
                   <Group type="102" attributes="0">
-                      <Group type="103" groupAlignment="0" attributes="0">
-                          <Group type="102" alignment="0" attributes="0">
-                              <Component id="btnAddStaff" min="-2" max="-2" attributes="0"/>
-                              <EmptySpace type="unrelated" max="-2" attributes="0"/>
-                              <Component id="btnUpdateStaff" min="-2" max="-2" attributes="0"/>
-                              <EmptySpace max="-2" attributes="0"/>
-                              <Component id="btnDeleteStaff" min="-2" max="-2" attributes="0"/>
-                              <EmptySpace max="-2" attributes="0"/>
-                              <Component id="btnClearStaff" min="-2" max="-2" attributes="0"/>
-                          </Group>
-                          <Group type="102" alignment="0" attributes="0">
-                              <EmptySpace max="-2" attributes="0"/>
-                              <Group type="103" groupAlignment="0" attributes="0">
-                                  <Component id="jScrollPane1" min="-2" pref="344" max="-2" attributes="0"/>
-                                  <Group type="102" attributes="0">
-                                      <Component id="jLabel8" min="-2" max="-2" attributes="0"/>
-                                      <EmptySpace max="-2" attributes="0"/>
-                                      <Component id="txtSearchStaff" min="-2" max="-2" attributes="0"/>
-                                      <EmptySpace max="-2" attributes="0"/>
-                                      <Component id="btnSearchStaff" min="-2" max="-2" attributes="0"/>
-                                  </Group>
-                              </Group>
-                          </Group>
-                      </Group>
-                      <EmptySpace max="32767" attributes="0"/>
+                    <EmptySpace min="0" pref="0" max="32767" attributes="0" />
+                    <Component id="btnAddStaff" min="-2" max="-2" attributes="0" pref="110" />
+                    <EmptySpace min="10" pref="10" max="10" attributes="0" />
+                    <Component id="btnUpdateStaff" min="-2" max="-2" attributes="0" pref="110" />
+                    <EmptySpace min="10" pref="10" max="10" attributes="0" />
+                    <Component id="btnDeleteStaff" min="-2" max="-2" attributes="0" pref="110" />
+                    <EmptySpace min="10" pref="10" max="10" attributes="0" />
+                    <Component id="btnClearStaff" min="-2" max="-2" attributes="0" pref="110" />
                   </Group>
+                </Group>
+                <EmptySpace min="20" pref="20" max="20" attributes="0" />
               </Group>
             </DimensionLayout>
             <DimensionLayout dim="1">
-              <Group type="103" groupAlignment="0" attributes="0">
-                  <Group type="102" alignment="0" attributes="0">
-                      <EmptySpace max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="3" attributes="0">
-                          <Component id="jLabel1" alignment="3" min="-2" max="-2" attributes="0"/>
-                          <Component id="txtStaffId" alignment="3" min="-2" max="-2" attributes="0"/>
-                      </Group>
-                      <EmptySpace max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="3" attributes="0">
-                          <Component id="jLabel3" alignment="3" min="-2" max="-2" attributes="0"/>
-                          <Component id="txtStaffName" alignment="3" min="-2" max="-2" attributes="0"/>
-                      </Group>
-                      <EmptySpace max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="0" attributes="0">
-                          <Component id="jLabel2" min="-2" max="-2" attributes="0"/>
-                          <Group type="102" alignment="0" attributes="0">
-                              <Group type="103" groupAlignment="3" attributes="0">
-                                  <Component id="jLabel6" alignment="3" min="-2" max="-2" attributes="0"/>
-                                  <Component id="txtStaffPhone" alignment="3" min="-2" max="-2" attributes="0"/>
-                              </Group>
-                              <EmptySpace max="-2" attributes="0"/>
-                              <Group type="103" groupAlignment="3" attributes="0">
-                                  <Component id="jLabel10" alignment="3" min="-2" max="-2" attributes="0"/>
-                                  <Component id="txtStaffEmail" alignment="3" min="-2" max="-2" attributes="0"/>
-                              </Group>
-                          </Group>
-                      </Group>
-                      <EmptySpace max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="3" attributes="0">
-                          <Component id="jLabel11" alignment="3" min="-2" max="-2" attributes="0"/>
-                          <Component id="cmbStaffRole" alignment="3" min="-2" max="-2" attributes="0"/>
-                      </Group>
-                      <EmptySpace min="-2" pref="6" max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="0" attributes="0">
-                          <Component id="jLabel5" min="-2" max="-2" attributes="0"/>
-                          <Group type="103" alignment="0" groupAlignment="3" attributes="0">
-                              <Component id="jLabel7" alignment="3" min="-2" max="-2" attributes="0"/>
-                              <Component id="pwdStaffPassword" alignment="3" min="-2" max="-2" attributes="0"/>
-                          </Group>
-                      </Group>
-                      <EmptySpace max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="3" attributes="0">
-                          <Component id="btnAddStaff" alignment="3" min="-2" max="-2" attributes="0"/>
-                          <Component id="btnUpdateStaff" alignment="3" min="-2" max="-2" attributes="0"/>
-                          <Component id="btnDeleteStaff" alignment="3" min="-2" max="-2" attributes="0"/>
-                          <Component id="btnClearStaff" alignment="3" min="-2" max="-2" attributes="0"/>
-                      </Group>
-                      <EmptySpace max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="3" attributes="0">
-                          <Component id="jLabel8" alignment="3" min="-2" max="-2" attributes="0"/>
-                          <Component id="txtSearchStaff" alignment="3" min="-2" max="-2" attributes="0"/>
-                          <Component id="btnSearchStaff" alignment="3" min="-2" max="-2" attributes="0"/>
-                      </Group>
-                      <EmptySpace min="-2" pref="37" max="-2" attributes="0"/>
-                      <Component id="jScrollPane1" min="-2" pref="147" max="-2" attributes="0"/>
-                      <EmptySpace max="32767" attributes="0"/>
-                      <Component id="jLabel4" min="-2" max="-2" attributes="0"/>
-                  </Group>
+              <Group type="102" attributes="0">
+                <EmptySpace min="20" pref="20" max="20" attributes="0" />
+                <Group type="103" attributes="0" groupAlignment="3">
+                  <Component id="jLabel8" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="txtSearchStaff" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="btnSearchStaff" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="btnResetStaffSearch" min="-2" max="-2" attributes="0" pref="34" />
+                </Group>
+                <EmptySpace min="15" pref="15" max="15" attributes="0" />
+                <Component id="lblStaffRecords" min="-2" max="-2" attributes="0" />
+                <EmptySpace min="6" pref="6" max="6" attributes="0" />
+                <Component id="jScrollPane1" min="100" max="32767" attributes="0" pref="200" />
+                <EmptySpace min="15" pref="15" max="15" attributes="0" />
+                <Component id="lblStaffDetails" min="-2" max="-2" attributes="0" />
+                <EmptySpace min="8" pref="8" max="8" attributes="0" />
+                <Group type="103" attributes="0" groupAlignment="3">
+                  <Component id="jLabel1" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="txtStaffId" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="jLabel3" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="txtStaffName" min="-2" max="-2" attributes="0" pref="34" />
+                </Group>
+                <EmptySpace min="10" pref="10" max="10" attributes="0" />
+                <Group type="103" attributes="0" groupAlignment="3">
+                  <Component id="jLabel6" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="txtStaffPhone" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="jLabel10" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="txtStaffEmail" min="-2" max="-2" attributes="0" pref="34" />
+                </Group>
+                <EmptySpace min="10" pref="10" max="10" attributes="0" />
+                <Group type="103" attributes="0" groupAlignment="3">
+                  <Component id="jLabel11" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="cmbStaffRole" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="jLabel7" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="pwdStaffPassword" min="-2" max="-2" attributes="0" pref="34" />
+                </Group>
+                <EmptySpace min="15" pref="15" max="15" attributes="0" />
+                <Group type="103" attributes="0" groupAlignment="3">
+                  <Component id="btnAddStaff" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="btnUpdateStaff" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="btnDeleteStaff" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="btnClearStaff" min="-2" max="-2" attributes="0" pref="34" />
+                </Group>
+                <EmptySpace min="20" pref="20" max="20" attributes="0" />
               </Group>
             </DimensionLayout>
           </Layout>
           <SubComponents>
+            <Component class="javax.swing.JLabel" name="jLabel8">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Search" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JTextField" name="txtSearchStaff">
+              <Properties>
+                <Property name="columns" type="int" value="15" />
+                <Property name="toolTipText" type="java.lang.String" value="User ID or name" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JButton" name="btnSearchStaff">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Search" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnSearchStaffActionPerformed" />
+              </Events>
+            </Component>
+            <Component class="javax.swing.JButton" name="btnResetStaffSearch">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Reset" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnResetStaffSearchActionPerformed" />
+              </Events>
+            </Component>
+            <Component class="javax.swing.JLabel" name="lblStaffRecords">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Staff records" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="1" />
+                </Property>
+              </Properties>
+            </Component>
+            <Container class="javax.swing.JScrollPane" name="jScrollPane1">
+              <AuxValues>
+                <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true" />
+              </AuxValues>
+              <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+              <SubComponents>
+                <Component class="javax.swing.JTable" name="tblStaff">
+                  <Properties>
+                    <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
+                      <Table columnCount="5" rowCount="0">
+                        <Column editable="false" title="Staff ID" type="java.lang.String" />
+                        <Column editable="false" title="Name" type="java.lang.String" />
+                        <Column editable="false" title="Phone" type="java.lang.String" />
+                        <Column editable="false" title="Email" type="java.lang.String" />
+                        <Column editable="false" title="Role" type="java.lang.String" />
+                      </Table>
+                    </Property>
+                    <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                      <Font name="SansSerif" size="14" style="0" />
+                    </Property>
+                    <Property name="rowHeight" type="int" value="25" />
+                    <Property name="selectionMode" type="int" value="0" />
+                  </Properties>
+                  <Events>
+                    <EventHandler event="mouseClicked" listener="java.awt.event.MouseListener" parameters="java.awt.event.MouseEvent" handler="tblStaffMouseClicked" />
+                  </Events>
+                </Component>
+              </SubComponents>
+              <Properties>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
+            </Container>
+            <Component class="javax.swing.JLabel" name="lblStaffDetails">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Staff details" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="1" />
+                </Property>
+              </Properties>
+            </Component>
             <Component class="javax.swing.JLabel" name="jLabel1">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Staff ID:"/>
+                <Property name="text" type="java.lang.String" value="Staff ID:" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
               </Properties>
             </Component>
             <Component class="javax.swing.JTextField" name="txtStaffId">
-            </Component>
-            <Component class="javax.swing.JLabel" name="jLabel2">
+              <Properties>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
             </Component>
             <Component class="javax.swing.JLabel" name="jLabel3">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Name:"/>
+                <Property name="text" type="java.lang.String" value="Name:" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
               </Properties>
             </Component>
             <Component class="javax.swing.JTextField" name="txtStaffName">
-            </Component>
-            <Component class="javax.swing.JLabel" name="jLabel4">
+              <Properties>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
             </Component>
             <Component class="javax.swing.JLabel" name="jLabel6">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Phone:"/>
-              </Properties>
-            </Component>
-            <Component class="javax.swing.JLabel" name="jLabel10">
-              <Properties>
-                <Property name="text" type="java.lang.String" value="Email:"/>
+                <Property name="text" type="java.lang.String" value="Phone:" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
               </Properties>
             </Component>
             <Component class="javax.swing.JTextField" name="txtStaffPhone">
               <Events>
-                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="txtStaffPhoneActionPerformed"/>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="txtStaffPhoneActionPerformed" />
               </Events>
+              <Properties>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel10">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Email:" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
             </Component>
             <Component class="javax.swing.JTextField" name="txtStaffEmail">
+              <Properties>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
             </Component>
             <Component class="javax.swing.JLabel" name="jLabel11">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Role:"/>
+                <Property name="text" type="java.lang.String" value="Role:" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
               </Properties>
             </Component>
             <Component class="javax.swing.JComboBox" name="cmbStaffRole">
               <Properties>
                 <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
                   <StringArray count="3">
-                    <StringItem index="0" value="Instructor"/>
-                    <StringItem index="1" value="Facilities Officer"/>
-                    <StringItem index="2" value="Attendance Officer"/>
+                    <StringItem index="0" value="Instructor" />
+                    <StringItem index="1" value="Facilities Officer" />
+                    <StringItem index="2" value="Attendance Officer" />
                   </StringArray>
+                </Property>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
                 </Property>
               </Properties>
               <Events>
-                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="cmbStaffRoleActionPerformed"/>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="cmbStaffRoleActionPerformed" />
               </Events>
               <AuxValues>
-                <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+                <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;" />
               </AuxValues>
-            </Component>
-            <Component class="javax.swing.JLabel" name="jLabel5">
             </Component>
             <Component class="javax.swing.JLabel" name="jLabel7">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Password:"/>
+                <Property name="text" type="java.lang.String" value="Password:" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
               </Properties>
             </Component>
             <Component class="javax.swing.JPasswordField" name="pwdStaffPassword">
               <Events>
-                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="pwdStaffPasswordActionPerformed"/>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="pwdStaffPasswordActionPerformed" />
               </Events>
+              <Properties>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
             </Component>
             <Component class="javax.swing.JButton" name="btnAddStaff">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Add"/>
+                <Property name="text" type="java.lang.String" value="Add" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
               </Properties>
               <Events>
-                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnAddStaffActionPerformed"/>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnAddStaffActionPerformed" />
               </Events>
             </Component>
             <Component class="javax.swing.JButton" name="btnUpdateStaff">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Update"/>
+                <Property name="text" type="java.lang.String" value="Update" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
               </Properties>
               <Events>
-                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnUpdateStaffActionPerformed"/>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnUpdateStaffActionPerformed" />
               </Events>
             </Component>
             <Component class="javax.swing.JButton" name="btnDeleteStaff">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Delete"/>
+                <Property name="text" type="java.lang.String" value="Delete" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
               </Properties>
               <Events>
-                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnDeleteStaffActionPerformed"/>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnDeleteStaffActionPerformed" />
               </Events>
             </Component>
             <Component class="javax.swing.JButton" name="btnClearStaff">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Clear"/>
+                <Property name="text" type="java.lang.String" value="Clear" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
               </Properties>
               <Events>
-                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnClearStaffActionPerformed"/>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnClearStaffActionPerformed" />
               </Events>
             </Component>
-            <Component class="javax.swing.JLabel" name="jLabel8">
-              <Properties>
-                <Property name="text" type="java.lang.String" value="Search:"/>
-              </Properties>
-            </Component>
-            <Component class="javax.swing.JTextField" name="txtSearchStaff">
-              <Properties>
-                <Property name="columns" type="int" value="15"/>
-              </Properties>
-            </Component>
-            <Component class="javax.swing.JButton" name="btnSearchStaff">
-              <Properties>
-                <Property name="text" type="java.lang.String" value="Search"/>
-              </Properties>
-              <Events>
-                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnSearchStaffActionPerformed"/>
-              </Events>
-            </Component>
-            <Container class="javax.swing.JScrollPane" name="jScrollPane1">
-              <AuxValues>
-                <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
-              </AuxValues>
-
-              <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
-              <SubComponents>
-                <Component class="javax.swing.JTable" name="tblStaff">
-                  <Properties>
-                    <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
-                      <Table columnCount="5" rowCount="0">
-                        <Column editable="false" title="Staff ID" type="java.lang.String"/>
-                        <Column editable="false" title="Name" type="java.lang.String"/>
-                        <Column editable="false" title="Phone" type="java.lang.String"/>
-                        <Column editable="false" title="Email" type="java.lang.String"/>
-                        <Column editable="false" title="Role" type="java.lang.String"/>
-                      </Table>
-                    </Property>
-                  </Properties>
-                  <Events>
-                    <EventHandler event="mouseClicked" listener="java.awt.event.MouseListener" parameters="java.awt.event.MouseEvent" handler="tblStaffMouseClicked"/>
-                  </Events>
-                </Component>
-              </SubComponents>
-            </Container>
           </SubComponents>
         </Container>
         <Container class="javax.swing.JPanel" name="jPanel2">
           <Constraints>
             <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout" value="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout$JTabbedPaneConstraintsDescription">
               <JTabbedPaneConstraints tabName="Manage Students">
-                <Property name="tabTitle" type="java.lang.String" value="Manage Students"/>
+                <Property name="tabTitle" type="java.lang.String" value="Manage Students" />
               </JTabbedPaneConstraints>
             </Constraint>
           </Constraints>
-
           <Layout>
             <DimensionLayout dim="0">
-              <Group type="103" groupAlignment="0" attributes="0">
+              <Group type="102" attributes="0">
+                <EmptySpace min="20" pref="20" max="20" attributes="0" />
+                <Group type="103" attributes="0" groupAlignment="0">
                   <Group type="102" attributes="0">
-                      <EmptySpace max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="0" attributes="0">
-                          <Group type="102" alignment="0" attributes="0">
-                              <Component id="jLabel9" min="-2" max="-2" attributes="0"/>
-                              <EmptySpace max="-2" attributes="0"/>
-                              <Group type="103" groupAlignment="0" attributes="0">
-                                  <Group type="103" groupAlignment="0" max="-2" attributes="0">
-                                      <Group type="102" attributes="0">
-                                          <Component id="jLabel12" min="-2" max="-2" attributes="0"/>
-                                          <EmptySpace max="-2" attributes="0"/>
-                                          <Component id="pwdStudentPassword" max="32767" attributes="0"/>
-                                      </Group>
-                                      <Group type="102" attributes="0">
-                                          <Component id="lblStudentEmail" min="-2" max="-2" attributes="0"/>
-                                          <EmptySpace max="-2" attributes="0"/>
-                                          <Component id="txtStudentEmail" max="32767" attributes="0"/>
-                                      </Group>
-                                      <Group type="102" attributes="0">
-                                          <Component id="lblStudentPhone" min="-2" max="-2" attributes="0"/>
-                                          <EmptySpace max="-2" attributes="0"/>
-                                          <Component id="txtStudentPhone" max="32767" attributes="0"/>
-                                      </Group>
-                                      <Group type="102" attributes="0">
-                                          <Component id="lblStudentName" min="-2" max="-2" attributes="0"/>
-                                          <EmptySpace max="-2" attributes="0"/>
-                                          <Component id="txtStudentName" max="32767" attributes="0"/>
-                                      </Group>
-                                      <Group type="102" attributes="0">
-                                          <Component id="lblStudentId" min="-2" max="-2" attributes="0"/>
-                                          <EmptySpace max="-2" attributes="0"/>
-                                          <Component id="txtStudentId" min="-2" pref="192" max="-2" attributes="0"/>
-                                      </Group>
-                                  </Group>
-                                  <Group type="102" alignment="0" attributes="0">
-                                      <Group type="103" groupAlignment="1" max="-2" attributes="0">
-                                          <Group type="102" attributes="0">
-                                              <EmptySpace min="6" pref="6" max="-2" attributes="0"/>
-                                              <Component id="jLabel13" min="-2" max="-2" attributes="0"/>
-                                              <EmptySpace max="-2" attributes="0"/>
-                                              <Component id="txtSearchStudent" max="32767" attributes="0"/>
-                                          </Group>
-                                          <Group type="102" attributes="0">
-                                              <Component id="btnAddStudent" min="-2" max="-2" attributes="0"/>
-                                              <EmptySpace max="-2" attributes="0"/>
-                                              <Component id="btnUpdateStudent" min="-2" max="-2" attributes="0"/>
-                                              <EmptySpace max="-2" attributes="0"/>
-                                              <Component id="btnDeleteStudent" min="-2" max="-2" attributes="0"/>
-                                          </Group>
-                                      </Group>
-                                      <EmptySpace max="-2" attributes="0"/>
-                                      <Group type="103" groupAlignment="0" attributes="0">
-                                          <Component id="btnClearStudent" min="-2" max="-2" attributes="0"/>
-                                          <Component id="btnSearchStudent" min="-2" max="-2" attributes="0"/>
-                                      </Group>
-                                  </Group>
-                              </Group>
-                          </Group>
-                          <Component id="jScrollPane2" alignment="0" min="-2" pref="361" max="-2" attributes="0"/>
-                      </Group>
-                      <EmptySpace pref="47" max="32767" attributes="0"/>
+                    <Component id="jLabel13" min="-2" max="-2" attributes="0" />
+                    <EmptySpace min="10" pref="10" max="10" attributes="0" />
+                    <Component id="txtSearchStudent" min="100" max="32767" attributes="0" pref="300" />
+                    <EmptySpace min="15" pref="15" max="15" attributes="0" />
+                    <Component id="btnSearchStudent" min="-2" max="-2" attributes="0" pref="110" />
+                    <EmptySpace min="10" pref="10" max="10" attributes="0" />
+                    <Component id="btnResetStudentSearch" min="-2" max="-2" attributes="0" pref="110" />
                   </Group>
+                  <Component id="lblStudentRecords" min="-2" max="-2" attributes="0" />
+                  <Component id="jScrollPane2" min="200" max="32767" attributes="0" pref="800" />
+                  <Component id="lblStudentDetails" min="-2" max="-2" attributes="0" />
+                  <Group type="102" attributes="0">
+                    <Group type="103" attributes="0" groupAlignment="0">
+                      <Component id="lblStudentId" min="-2" max="-2" attributes="0" pref="92" />
+                      <Component id="lblStudentPhone" min="-2" max="-2" attributes="0" pref="92" />
+                      <Component id="jLabel12" min="-2" max="-2" attributes="0" pref="92" />
+                    </Group>
+                    <EmptySpace min="10" pref="10" max="10" attributes="0" />
+                    <Group type="103" attributes="0" groupAlignment="0">
+                      <Component id="txtStudentId" min="100" max="32767" attributes="0" pref="250" />
+                      <Component id="txtStudentPhone" min="100" max="32767" attributes="0" pref="250" />
+                      <Component id="pwdStudentPassword" min="100" max="32767" attributes="0" pref="250" />
+                    </Group>
+                    <EmptySpace min="24" pref="24" max="24" attributes="0" />
+                    <Group type="103" attributes="0" groupAlignment="0">
+                      <Component id="lblStudentName" min="-2" max="-2" attributes="0" pref="75" />
+                      <Component id="lblStudentEmail" min="-2" max="-2" attributes="0" pref="75" />
+                    </Group>
+                    <EmptySpace min="10" pref="10" max="10" attributes="0" />
+                    <Group type="103" attributes="0" groupAlignment="0">
+                      <Component id="txtStudentName" min="100" max="32767" attributes="0" pref="250" />
+                      <Component id="txtStudentEmail" min="100" max="32767" attributes="0" pref="250" />
+                    </Group>
+                  </Group>
+                  <Group type="102" attributes="0">
+                    <EmptySpace min="0" pref="0" max="32767" attributes="0" />
+                    <Component id="btnAddStudent" min="-2" max="-2" attributes="0" pref="110" />
+                    <EmptySpace min="10" pref="10" max="10" attributes="0" />
+                    <Component id="btnUpdateStudent" min="-2" max="-2" attributes="0" pref="110" />
+                    <EmptySpace min="10" pref="10" max="10" attributes="0" />
+                    <Component id="btnDeleteStudent" min="-2" max="-2" attributes="0" pref="110" />
+                    <EmptySpace min="10" pref="10" max="10" attributes="0" />
+                    <Component id="btnClearStudent" min="-2" max="-2" attributes="0" pref="110" />
+                  </Group>
+                </Group>
+                <EmptySpace min="20" pref="20" max="20" attributes="0" />
               </Group>
             </DimensionLayout>
             <DimensionLayout dim="1">
-              <Group type="103" groupAlignment="0" attributes="0">
-                  <Group type="102" alignment="0" attributes="0">
-                      <EmptySpace max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="0" attributes="0">
-                          <Group type="103" groupAlignment="3" attributes="0">
-                              <Component id="lblStudentId" alignment="3" min="-2" max="-2" attributes="0"/>
-                              <Component id="txtStudentId" alignment="3" min="-2" max="-2" attributes="0"/>
-                          </Group>
-                          <Component id="jLabel9" min="-2" max="-2" attributes="0"/>
-                      </Group>
-                      <EmptySpace max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="3" attributes="0">
-                          <Component id="lblStudentName" alignment="3" min="-2" max="-2" attributes="0"/>
-                          <Component id="txtStudentName" alignment="3" min="-2" max="-2" attributes="0"/>
-                      </Group>
-                      <EmptySpace max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="3" attributes="0">
-                          <Component id="lblStudentPhone" alignment="3" min="-2" max="-2" attributes="0"/>
-                          <Component id="txtStudentPhone" alignment="3" min="-2" max="-2" attributes="0"/>
-                      </Group>
-                      <EmptySpace max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="3" attributes="0">
-                          <Component id="lblStudentEmail" alignment="3" min="-2" max="-2" attributes="0"/>
-                          <Component id="txtStudentEmail" alignment="3" min="-2" max="-2" attributes="0"/>
-                      </Group>
-                      <EmptySpace max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="3" attributes="0">
-                          <Component id="jLabel12" alignment="3" min="-2" max="-2" attributes="0"/>
-                          <Component id="pwdStudentPassword" alignment="3" min="-2" max="-2" attributes="0"/>
-                      </Group>
-                      <EmptySpace type="unrelated" max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="3" attributes="0">
-                          <Component id="btnAddStudent" alignment="3" min="-2" max="-2" attributes="0"/>
-                          <Component id="btnUpdateStudent" alignment="3" min="-2" pref="23" max="-2" attributes="0"/>
-                          <Component id="btnDeleteStudent" alignment="3" min="-2" pref="23" max="-2" attributes="0"/>
-                          <Component id="btnClearStudent" alignment="3" min="-2" max="-2" attributes="0"/>
-                      </Group>
-                      <EmptySpace type="unrelated" max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="3" attributes="0">
-                          <Component id="jLabel13" alignment="3" min="-2" max="-2" attributes="0"/>
-                          <Component id="txtSearchStudent" alignment="3" min="-2" max="-2" attributes="0"/>
-                          <Component id="btnSearchStudent" alignment="3" min="-2" max="-2" attributes="0"/>
-                      </Group>
-                      <EmptySpace type="separate" max="-2" attributes="0"/>
-                      <Component id="jScrollPane2" min="-2" pref="402" max="-2" attributes="0"/>
-                      <EmptySpace pref="630" max="32767" attributes="0"/>
-                  </Group>
+              <Group type="102" attributes="0">
+                <EmptySpace min="20" pref="20" max="20" attributes="0" />
+                <Group type="103" attributes="0" groupAlignment="3">
+                  <Component id="jLabel13" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="txtSearchStudent" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="btnSearchStudent" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="btnResetStudentSearch" min="-2" max="-2" attributes="0" pref="34" />
+                </Group>
+                <EmptySpace min="15" pref="15" max="15" attributes="0" />
+                <Component id="lblStudentRecords" min="-2" max="-2" attributes="0" />
+                <EmptySpace min="6" pref="6" max="6" attributes="0" />
+                <Component id="jScrollPane2" min="100" max="32767" attributes="0" pref="200" />
+                <EmptySpace min="15" pref="15" max="15" attributes="0" />
+                <Component id="lblStudentDetails" min="-2" max="-2" attributes="0" />
+                <EmptySpace min="8" pref="8" max="8" attributes="0" />
+                <Group type="103" attributes="0" groupAlignment="3">
+                  <Component id="lblStudentId" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="txtStudentId" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="lblStudentName" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="txtStudentName" min="-2" max="-2" attributes="0" pref="34" />
+                </Group>
+                <EmptySpace min="10" pref="10" max="10" attributes="0" />
+                <Group type="103" attributes="0" groupAlignment="3">
+                  <Component id="lblStudentPhone" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="txtStudentPhone" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="lblStudentEmail" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="txtStudentEmail" min="-2" max="-2" attributes="0" pref="34" />
+                </Group>
+                <EmptySpace min="10" pref="10" max="10" attributes="0" />
+                <Group type="103" attributes="0" groupAlignment="3">
+                  <Component id="jLabel12" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="pwdStudentPassword" min="-2" max="-2" attributes="0" pref="34" />
+                </Group>
+                <EmptySpace min="15" pref="15" max="15" attributes="0" />
+                <Group type="103" attributes="0" groupAlignment="3">
+                  <Component id="btnAddStudent" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="btnUpdateStudent" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="btnDeleteStudent" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="btnClearStudent" min="-2" max="-2" attributes="0" pref="34" />
+                </Group>
+                <EmptySpace min="20" pref="20" max="20" attributes="0" />
               </Group>
             </DimensionLayout>
           </Layout>
           <SubComponents>
-            <Component class="javax.swing.JLabel" name="jLabel9">
-            </Component>
-            <Component class="javax.swing.JLabel" name="lblStudentId">
-              <Properties>
-                <Property name="text" type="java.lang.String" value="Student ID:"/>
-              </Properties>
-            </Component>
-            <Component class="javax.swing.JTextField" name="txtStudentId">
-            </Component>
-            <Component class="javax.swing.JLabel" name="lblStudentName">
-              <Properties>
-                <Property name="text" type="java.lang.String" value="Name:"/>
-              </Properties>
-            </Component>
-            <Component class="javax.swing.JTextField" name="txtStudentName">
-            </Component>
-            <Component class="javax.swing.JLabel" name="lblStudentPhone">
-              <Properties>
-                <Property name="text" type="java.lang.String" value="Phone:"/>
-              </Properties>
-            </Component>
-            <Component class="javax.swing.JTextField" name="txtStudentPhone">
-            </Component>
-            <Component class="javax.swing.JLabel" name="lblStudentEmail">
-              <Properties>
-                <Property name="text" type="java.lang.String" value="Email:"/>
-              </Properties>
-            </Component>
-            <Component class="javax.swing.JTextField" name="txtStudentEmail">
-              <Events>
-                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="txtStudentEmailActionPerformed"/>
-              </Events>
-            </Component>
-            <Component class="javax.swing.JLabel" name="jLabel12">
-              <Properties>
-                <Property name="text" type="java.lang.String" value="Password:"/>
-              </Properties>
-            </Component>
-            <Component class="javax.swing.JPasswordField" name="pwdStudentPassword">
-            </Component>
-            <Component class="javax.swing.JButton" name="btnAddStudent">
-              <Properties>
-                <Property name="text" type="java.lang.String" value="Add"/>
-              </Properties>
-              <Events>
-                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnAddStudentActionPerformed"/>
-              </Events>
-            </Component>
-            <Component class="javax.swing.JButton" name="btnUpdateStudent">
-              <Properties>
-                <Property name="text" type="java.lang.String" value="Update"/>
-              </Properties>
-              <Events>
-                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnUpdateStudentActionPerformed"/>
-              </Events>
-            </Component>
-            <Component class="javax.swing.JButton" name="btnDeleteStudent">
-              <Properties>
-                <Property name="text" type="java.lang.String" value="Delete"/>
-              </Properties>
-              <Events>
-                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnDeleteStudentActionPerformed"/>
-              </Events>
-            </Component>
-            <Component class="javax.swing.JButton" name="btnClearStudent">
-              <Properties>
-                <Property name="text" type="java.lang.String" value="Clear"/>
-              </Properties>
-              <Events>
-                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnClearStudentActionPerformed"/>
-              </Events>
-            </Component>
             <Component class="javax.swing.JLabel" name="jLabel13">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Search:"/>
+                <Property name="text" type="java.lang.String" value="Search" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
               </Properties>
             </Component>
             <Component class="javax.swing.JTextField" name="txtSearchStudent">
               <Properties>
-                <Property name="columns" type="int" value="15"/>
+                <Property name="columns" type="int" value="15" />
+                <Property name="toolTipText" type="java.lang.String" value="User ID or name" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
               </Properties>
             </Component>
             <Component class="javax.swing.JButton" name="btnSearchStudent">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Search"/>
+                <Property name="text" type="java.lang.String" value="Search" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
               </Properties>
               <Events>
-                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnSearchStudentActionPerformed"/>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnSearchStudentActionPerformed" />
               </Events>
+            </Component>
+            <Component class="javax.swing.JButton" name="btnResetStudentSearch">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Reset" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnResetStudentSearchActionPerformed" />
+              </Events>
+            </Component>
+            <Component class="javax.swing.JLabel" name="lblStudentRecords">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Student records" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="1" />
+                </Property>
+              </Properties>
             </Component>
             <Container class="javax.swing.JScrollPane" name="jScrollPane2">
               <AuxValues>
-                <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
+                <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true" />
               </AuxValues>
-
-              <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+              <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
               <SubComponents>
                 <Component class="javax.swing.JTable" name="tblStudent">
                   <Properties>
                     <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
                       <Table columnCount="4" rowCount="0">
-                        <Column editable="false" title="Student ID" type="java.lang.String"/>
-                        <Column editable="false" title="Name" type="java.lang.String"/>
-                        <Column editable="false" title="Phone" type="java.lang.String"/>
-                        <Column editable="false" title="Email" type="java.lang.String"/>
+                        <Column editable="false" title="Student ID" type="java.lang.String" />
+                        <Column editable="false" title="Name" type="java.lang.String" />
+                        <Column editable="false" title="Phone" type="java.lang.String" />
+                        <Column editable="false" title="Email" type="java.lang.String" />
                       </Table>
                     </Property>
+                    <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                      <Font name="SansSerif" size="14" style="0" />
+                    </Property>
+                    <Property name="rowHeight" type="int" value="25" />
+                    <Property name="selectionMode" type="int" value="0" />
                   </Properties>
                   <Events>
-                    <EventHandler event="mouseClicked" listener="java.awt.event.MouseListener" parameters="java.awt.event.MouseEvent" handler="tblStudentMouseClicked"/>
+                    <EventHandler event="mouseClicked" listener="java.awt.event.MouseListener" parameters="java.awt.event.MouseEvent" handler="tblStudentMouseClicked" />
                   </Events>
                 </Component>
               </SubComponents>
+              <Properties>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
             </Container>
+            <Component class="javax.swing.JLabel" name="lblStudentDetails">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Student details" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="1" />
+                </Property>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="lblStudentId">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Student ID:" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JTextField" name="txtStudentId">
+              <Properties>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="lblStudentName">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Name:" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JTextField" name="txtStudentName">
+              <Properties>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="lblStudentPhone">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Phone:" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JTextField" name="txtStudentPhone">
+              <Properties>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="lblStudentEmail">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Email:" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JTextField" name="txtStudentEmail">
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="txtStudentEmailActionPerformed" />
+              </Events>
+              <Properties>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel12">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Password:" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JPasswordField" name="pwdStudentPassword">
+              <Properties>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JButton" name="btnAddStudent">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Add" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnAddStudentActionPerformed" />
+              </Events>
+            </Component>
+            <Component class="javax.swing.JButton" name="btnUpdateStudent">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Update" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnUpdateStudentActionPerformed" />
+              </Events>
+            </Component>
+            <Component class="javax.swing.JButton" name="btnDeleteStudent">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Delete" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnDeleteStudentActionPerformed" />
+              </Events>
+            </Component>
+            <Component class="javax.swing.JButton" name="btnClearStudent">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Clear" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnClearStudentActionPerformed" />
+              </Events>
+            </Component>
           </SubComponents>
         </Container>
         <Container class="javax.swing.JPanel" name="jPanel3">
           <Constraints>
             <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout" value="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout$JTabbedPaneConstraintsDescription">
               <JTabbedPaneConstraints tabName="Payment Records">
-                <Property name="tabTitle" type="java.lang.String" value="Payment Records"/>
+                <Property name="tabTitle" type="java.lang.String" value="Payment Records" />
               </JTabbedPaneConstraints>
             </Constraint>
           </Constraints>
-
           <Layout>
             <DimensionLayout dim="0">
-              <Group type="103" groupAlignment="0" attributes="0">
-                  <Group type="102" alignment="0" attributes="0">
-                      <EmptySpace max="-2" attributes="0"/>
-                      <Component id="lblPaymentStudentId" min="-2" max="-2" attributes="0"/>
-                      <EmptySpace max="-2" attributes="0"/>
-                      <Component id="txtPaymentStudentId" min="-2" pref="202" max="-2" attributes="0"/>
-                      <EmptySpace max="32767" attributes="0"/>
-                  </Group>
+              <Group type="102" attributes="0">
+                <EmptySpace min="20" pref="20" max="20" attributes="0" />
+                <Group type="103" attributes="0" groupAlignment="0">
                   <Group type="102" attributes="0">
-                      <Group type="103" groupAlignment="0" attributes="0">
-                          <Component id="btnSearchPayment" alignment="0" min="-2" max="-2" attributes="0"/>
-                          <Component id="btnResetPayment" alignment="0" min="-2" max="-2" attributes="0"/>
-                          <Component id="btnRefreshPayment" alignment="0" min="-2" max="-2" attributes="0"/>
-                          <Component id="jScrollPane3" alignment="0" min="-2" pref="389" max="-2" attributes="0"/>
-                      </Group>
-                      <EmptySpace min="0" pref="25" max="32767" attributes="0"/>
+                    <Component id="lblPaymentStudentId" min="-2" max="-2" attributes="0" />
+                    <EmptySpace min="10" pref="10" max="10" attributes="0" />
+                    <Component id="txtPaymentStudentId" min="100" max="32767" attributes="0" pref="260" />
+                    <EmptySpace min="15" pref="15" max="15" attributes="0" />
+                    <Component id="btnSearchPayment" min="-2" max="-2" attributes="0" pref="110" />
+                    <EmptySpace min="10" pref="10" max="10" attributes="0" />
+                    <Component id="btnResetPayment" min="-2" max="-2" attributes="0" pref="110" />
+                    <EmptySpace min="10" pref="10" max="10" attributes="0" />
+                    <Component id="btnRefreshPayment" min="-2" max="-2" attributes="0" pref="110" />
                   </Group>
+                  <Component id="lblPaymentRecords" min="-2" max="-2" attributes="0" />
+                  <Component id="jScrollPane3" min="200" max="32767" attributes="0" pref="800" />
+                </Group>
+                <EmptySpace min="20" pref="20" max="20" attributes="0" />
               </Group>
             </DimensionLayout>
             <DimensionLayout dim="1">
-              <Group type="103" groupAlignment="0" attributes="0">
-                  <Group type="102" alignment="0" attributes="0">
-                      <EmptySpace max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="3" attributes="0">
-                          <Component id="lblPaymentStudentId" alignment="3" min="-2" max="-2" attributes="0"/>
-                          <Component id="txtPaymentStudentId" alignment="3" min="-2" max="-2" attributes="0"/>
-                      </Group>
-                      <EmptySpace max="-2" attributes="0"/>
-                      <Component id="btnSearchPayment" min="-2" max="-2" attributes="0"/>
-                      <EmptySpace max="-2" attributes="0"/>
-                      <Component id="btnResetPayment" min="-2" pref="23" max="-2" attributes="0"/>
-                      <EmptySpace max="-2" attributes="0"/>
-                      <Component id="btnRefreshPayment" min="-2" max="-2" attributes="0"/>
-                      <EmptySpace type="separate" max="-2" attributes="0"/>
-                      <Component id="jScrollPane3" min="-2" pref="402" max="-2" attributes="0"/>
-                      <EmptySpace pref="729" max="32767" attributes="0"/>
-                  </Group>
+              <Group type="102" attributes="0">
+                <EmptySpace min="20" pref="20" max="20" attributes="0" />
+                <Group type="103" attributes="0" groupAlignment="3">
+                  <Component id="lblPaymentStudentId" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="txtPaymentStudentId" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="btnSearchPayment" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="btnResetPayment" min="-2" max="-2" attributes="0" pref="34" />
+                  <Component id="btnRefreshPayment" min="-2" max="-2" attributes="0" pref="34" />
+                </Group>
+                <EmptySpace min="15" pref="15" max="15" attributes="0" />
+                <Component id="lblPaymentRecords" min="-2" max="-2" attributes="0" />
+                <EmptySpace min="6" pref="6" max="6" attributes="0" />
+                <Component id="jScrollPane3" min="180" max="32767" attributes="0" pref="400" />
+                <EmptySpace min="20" pref="20" max="20" attributes="0" />
               </Group>
             </DimensionLayout>
           </Layout>
           <SubComponents>
             <Component class="javax.swing.JLabel" name="lblPaymentStudentId">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Student ID:"/>
+                <Property name="text" type="java.lang.String" value="Student ID:" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
               </Properties>
             </Component>
             <Component class="javax.swing.JTextField" name="txtPaymentStudentId">
               <Properties>
-                <Property name="columns" type="int" value="15"/>
+                <Property name="columns" type="int" value="15" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
               </Properties>
             </Component>
             <Component class="javax.swing.JButton" name="btnSearchPayment">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Search"/>
+                <Property name="text" type="java.lang.String" value="Search" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
               </Properties>
               <Events>
-                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnSearchPaymentActionPerformed"/>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnSearchPaymentActionPerformed" />
               </Events>
             </Component>
             <Component class="javax.swing.JButton" name="btnResetPayment">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Reset"/>
+                <Property name="text" type="java.lang.String" value="Reset" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
               </Properties>
               <Events>
-                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnResetPaymentActionPerformed"/>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnResetPaymentActionPerformed" />
               </Events>
             </Component>
             <Component class="javax.swing.JButton" name="btnRefreshPayment">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Refresh"/>
+                <Property name="text" type="java.lang.String" value="Refresh" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
               </Properties>
               <Events>
-                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnRefreshPaymentActionPerformed"/>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnRefreshPaymentActionPerformed" />
               </Events>
+            </Component>
+            <Component class="javax.swing.JLabel" name="lblPaymentRecords">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Payment history" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="1" />
+                </Property>
+              </Properties>
             </Component>
             <Container class="javax.swing.JScrollPane" name="jScrollPane3">
               <AuxValues>
-                <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
+                <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true" />
               </AuxValues>
-
-              <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+              <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
               <SubComponents>
                 <Component class="javax.swing.JTable" name="tblPayment">
                   <Properties>
                     <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
-                      <Table columnCount="5" rowCount="4">
-                        <Column editable="false" title="Payment ID" type="java.lang.String"/>
-                        <Column editable="false" title="Student ID" type="java.lang.String"/>
-                        <Column editable="false" title="Booking ID" type="java.lang.String"/>
-                        <Column editable="false" title="Amount" type="java.lang.String"/>
-                        <Column editable="false" title="Payment Date" type="java.lang.String"/>
+                      <Table columnCount="5" rowCount="0">
+                        <Column editable="false" title="Payment ID" type="java.lang.String" />
+                        <Column editable="false" title="Student ID" type="java.lang.String" />
+                        <Column editable="false" title="Booking ID" type="java.lang.String" />
+                        <Column editable="false" title="Amount" type="java.lang.String" />
+                        <Column editable="false" title="Payment Date" type="java.lang.String" />
                       </Table>
                     </Property>
+                    <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                      <Font name="SansSerif" size="14" style="0" />
+                    </Property>
+                    <Property name="rowHeight" type="int" value="25" />
+                    <Property name="selectionMode" type="int" value="0" />
                   </Properties>
                 </Component>
               </SubComponents>
+              <Properties>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="14" style="0" />
+                </Property>
+              </Properties>
             </Container>
           </SubComponents>
         </Container>
